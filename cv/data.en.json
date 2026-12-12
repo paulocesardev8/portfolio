@@ -1,0 +1,97 @@
+{
+  "lang": "en",
+  "role": "Front-end Developer & Growth Engineer",
+  "location": "Rio Claro, SP, Brazil · Remote (UTC-3)",
+  "labels": {
+    "summary": "Summary",
+    "experience": "Experience",
+    "projects": "Selected projects",
+    "education": "Education",
+    "skills": "Skills",
+    "languages": "Languages",
+    "certifications": "Certifications",
+    "portfolio": "Portfolio"
+  },
+  "summary": "Front-end developer who also owns the numbers behind a page. I build web apps and landing pages with Next.js, React and TypeScript, wire server-side tracking (GA4, GTM, Meta Conversions API) and run the paid media that sends traffic to them, so I can connect code changes to business results. Background in data science and laboratory quality control; now doing a master's in AI systems. Looking for a remote front-end or growth engineering role.",
+  "experience": [
+    {
+      "role": "Front-end Developer & Growth Engineer",
+      "org": "Sintonia Solutions",
+      "period": "2023 – present",
+      "place": "Remote · own company",
+      "bullets": [
+        "Build web apps, sales pages and landing pages with Next.js (App Router), React and TypeScript, focused on performance, technical SEO and conversion.",
+        "Implement GA4, Google Tag Manager, Meta Pixel and the Conversions API in code; server-side events raised Event Match Quality from about 6 to about 9.",
+        "Cut the company site's hero video by 90% (16 MB → 1.6 MB) and load Three.js only on demand to protect Core Web Vitals.",
+        "Built a members area for paid guides: idempotent payment webhook, subscription lifecycle, AI assistant with plan-based credits and an admin panel with an audit log.",
+        "Run client paid media end to end, from landing page to ad account; one flooring retailer went from 61 to about 135 sales a month."
+      ]
+    },
+    {
+      "role": "Paid Media & Data Strategist",
+      "org": "DOOP Comunicação",
+      "period": "2024 – Dec 2025",
+      "place": "Remote",
+      "bullets": [
+        "Planned and ran Google Ads and Meta Ads campaigns for the agency's clients.",
+        "Analysed data and optimised campaigns on real conversion metrics; worked with developers on CRO improvements."
+      ]
+    },
+    {
+      "role": "Marketing Analyst / Paid Media",
+      "org": "Grupo Viviani",
+      "period": "Jun 2024 – Dec 2024",
+      "place": "Car dealership group, 20 stores",
+      "bullets": [
+        "Structured performance-driven digital campaigns across multi-store accounts.",
+        "Data analysis and strategic reports for the marketing team."
+      ]
+    },
+    {
+      "role": "Laboratory Technician",
+      "org": "PQ Corporation",
+      "period": "2020 – 2023",
+      "place": "Physical-chemical laboratory",
+      "bullets": [
+        "Quality and process control: technical analyses and parameter monitoring.",
+        "Trained and onboarded new team members."
+      ]
+    },
+    {
+      "role": "Team Lead",
+      "org": "Silva e Barbosa Supermercados",
+      "period": "2016 – 2018",
+      "place": "",
+      "bullets": [
+        "Led a team, organised processes and trained staff."
+      ]
+    }
+  ],
+  "projects": [
+    { "name": "Sintonia Solutions site", "url": "github.com/paulocesardev8/sintonia-landing", "desc": "Company landing page with a 3D laptop, scroll scenes and server-side tracking." },
+    { "name": "Guides Members App", "url": "github.com/paulocesardev8/guides-members-app", "desc": "Members area with payment webhooks, subscriptions, AI credits and admin audit." },
+    { "name": "Product Review Platform", "url": "github.com/paulocesardev8/modulo-engajamento-sistema-avaliacao-produto", "desc": "Reviews with tRPC, Supabase and n8n, plus AI review summaries (Mastra)." },
+    { "name": "SG Brasil Porcelanato", "url": "github.com/paulocesardev8/sg-brasil-landing-page", "desc": "Landing page and store for a porcelain tile brand." }
+  ],
+  "education": [
+    { "degree": "Master in Development and Management of AI Systems", "org": "ESIC Business & Marketing School · CODERS", "period": "Dec 2026 – in progress" },
+    { "degree": "Technology degree in Data Science", "org": "Centro Universitário União das Américas Descomplica", "period": "2023 – Nov 2026 · completed" }
+  ],
+  "skills": [
+    { "group": "Front-end", "items": "Next.js, React, TypeScript, JavaScript, HTML & CSS, Tailwind CSS, Three.js, web performance, accessibility" },
+    { "group": "Back-end & data", "items": "Node.js, Supabase, PostgreSQL, tRPC, Zod, REST & webhooks, Python · pandas" },
+    { "group": "Growth & analytics", "items": "GA4, Google Tag Manager, Meta Conversions API, Meta Ads, Google Ads, technical SEO, UTMs & attribution" },
+    { "group": "AI & tools", "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Git & GitHub, Vercel" }
+  ],
+  "languages": [
+    { "name": "Portuguese", "level": "native" },
+    { "name": "English", "level": "intermediate" },
+    { "name": "Spanish", "level": "intermediate" }
+  ],
+  "certifications": [
+    "Python Fundamentals and DevOps Fundamentals · DIO",
+    "GFT Start #6, programming logic · GFT · DIO",
+    "Microsoft Copilot · Microsoft",
+    "Paid traffic and digital performance specialisation"
+  ]
+}

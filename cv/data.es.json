@@ -1,0 +1,97 @@
+{
+  "lang": "es",
+  "role": "Front-end Developer & Growth Engineer",
+  "location": "Rio Claro, SP, Brasil · Remoto (UTC-3)",
+  "labels": {
+    "summary": "Perfil",
+    "experience": "Experiencia",
+    "projects": "Proyectos destacados",
+    "education": "Formación",
+    "skills": "Habilidades",
+    "languages": "Idiomas",
+    "certifications": "Certificaciones",
+    "portfolio": "Portafolio"
+  },
+  "summary": "Desarrollador front-end que también se ocupa de los números detrás de cada página. Construyo aplicaciones web y landing pages con Next.js, React y TypeScript, implemento tracking del lado del servidor (GA4, GTM, API de Conversiones de Meta) y gestiono los medios pagados que les llevan tráfico, para conectar cada cambio de código con un resultado de negocio. Titulado en Ciencia de Datos, con experiencia previa en control de calidad de laboratorio; actualmente curso un máster en sistemas de IA. Busco un puesto remoto de front-end o growth engineering.",
+  "experience": [
+    {
+      "role": "Desarrollador Front-end y Growth Engineer",
+      "org": "Sintonia Solutions",
+      "period": "2023 – actualidad",
+      "place": "Remoto · empresa propia",
+      "bullets": [
+        "Desarrollo aplicaciones web, páginas de venta y landing pages con Next.js (App Router), React y TypeScript, con foco en rendimiento, SEO técnico y conversión.",
+        "Implemento GA4, Google Tag Manager, Meta Pixel y la API de Conversiones en código; los eventos desde el servidor subieron el Event Match Quality de alrededor de 6 a alrededor de 9.",
+        "Reduje un 90% el vídeo del hero del sitio de la empresa (16 MB → 1,6 MB) y cargo Three.js solo bajo demanda para proteger los Core Web Vitals.",
+        "Construí un área de miembros para guías de pago: webhook de pago idempotente, ciclo de suscripción, asistente de IA con créditos por plan y panel de administración con auditoría.",
+        "Gestiono los medios pagados de clientes de punta a punta, de la landing page a la cuenta publicitaria; una tienda de pisos pasó de 61 a unas 135 ventas al mes."
+      ]
+    },
+    {
+      "role": "Estratega de Medios Pagados y Datos",
+      "org": "DOOP Comunicação",
+      "period": "2024 – dic 2025",
+      "place": "Remoto",
+      "bullets": [
+        "Planificación y ejecución de campañas en Google Ads y Meta Ads para los clientes de la agencia.",
+        "Análisis de datos y optimización según métricas reales de conversión; trabajo junto al equipo de desarrollo en mejoras de CRO."
+      ]
+    },
+    {
+      "role": "Analista de Marketing / Medios Pagados",
+      "org": "Grupo Viviani",
+      "period": "jun 2024 – dic 2024",
+      "place": "Red de concesionarios, 20 tiendas",
+      "bullets": [
+        "Estructuración de campañas digitales orientadas al rendimiento en cuentas multitienda.",
+        "Análisis de datos e informes estratégicos para el equipo de marketing."
+      ]
+    },
+    {
+      "role": "Técnico de Laboratorio",
+      "org": "PQ Corporation",
+      "period": "2020 – 2023",
+      "place": "Laboratorio fisicoquímico",
+      "bullets": [
+        "Control de calidad y de procesos: análisis técnicos y control de parámetros.",
+        "Formación y acompañamiento de nuevos compañeros."
+      ]
+    },
+    {
+      "role": "Líder de Sector",
+      "org": "Silva e Barbosa Supermercados",
+      "period": "2016 – 2018",
+      "place": "",
+      "bullets": [
+        "Liderazgo de equipo, organización de procesos y formación."
+      ]
+    }
+  ],
+  "projects": [
+    { "name": "Sitio de Sintonia Solutions", "url": "github.com/paulocesardev8/sintonia-landing", "desc": "Landing page de la empresa con portátil 3D, escenas de scroll y tracking del lado del servidor." },
+    { "name": "Guides Members App", "url": "github.com/paulocesardev8/guides-members-app", "desc": "Área de miembros con webhooks de pago, suscripciones, créditos de IA y auditoría en el panel." },
+    { "name": "Product Review Platform", "url": "github.com/paulocesardev8/modulo-engajamento-sistema-avaliacao-produto", "desc": "Reseñas con tRPC, Supabase y n8n, más resúmenes de reseñas con IA (Mastra)." },
+    { "name": "SG Brasil Porcelanato", "url": "github.com/paulocesardev8/sg-brasil-landing-page", "desc": "Landing page y tienda de una marca de porcelanato." }
+  ],
+  "education": [
+    { "degree": "Máster en Desarrollo y Gestión de Sistemas de IA", "org": "ESIC Business & Marketing School · CODERS", "period": "dic 2026 – en curso" },
+    { "degree": "Título tecnológico en Ciencia de Datos", "org": "Centro Universitário União das Américas Descomplica", "period": "2023 – nov 2026 · finalizado" }
+  ],
+  "skills": [
+    { "group": "Front-end", "items": "Next.js, React, TypeScript, JavaScript, HTML y CSS, Tailwind CSS, Three.js, rendimiento web, accesibilidad" },
+    { "group": "Back-end y datos", "items": "Node.js, Supabase, PostgreSQL, tRPC, Zod, REST y webhooks, Python · pandas" },
+    { "group": "Growth y analítica", "items": "GA4, Google Tag Manager, API de Conversiones de Meta, Meta Ads, Google Ads, SEO técnico, UTMs y atribución" },
+    { "group": "IA y herramientas", "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Git y GitHub, Vercel" }
+  ],
+  "languages": [
+    { "name": "Portugués", "level": "nativo" },
+    { "name": "Inglés", "level": "intermedio" },
+    { "name": "Español", "level": "intermedio" }
+  ],
+  "certifications": [
+    "Python Fundamentals y DevOps Fundamentals · DIO",
+    "GFT Start #6, lógica de programación · GFT · DIO",
+    "Microsoft Copilot · Microsoft",
+    "Especialización en tráfico pago y rendimiento digital"
+  ]
+}

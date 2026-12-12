@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<title>Paulo Cesar · CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=block" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 14mm 15mm 14mm; }
+  :root {
+    --ink: #0A0A0B; --ink-2: #3F3F46; --soft: #71717A; --line: #E4E4E7;
+    --orange: #E8621A; --grad: linear-gradient(135deg,#C30147 0%,#E8621A 55%,#FF6208 100%);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font: 400 9.6pt/1.45 Inter, system-ui, sans-serif; color: var(--ink-2); }
+  a { color: inherit; text-decoration: none; }
+  header { padding-bottom: 10pt; margin-bottom: 12pt; position: relative; }
+  header::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3pt; background: var(--grad); border-radius: 2pt; }
+  .prompt { font: 500 8pt 'JetBrains Mono', monospace; color: var(--orange); margin-bottom: 4pt; }
+  h1 { font: 700 24pt/1.05 'Space Grotesk', sans-serif; color: var(--ink); letter-spacing: -.02em; }
+  .role { font: 600 12pt 'Space Grotesk', sans-serif; color: var(--ink); margin-top: 3pt; }
+  .meta { margin-top: 6pt; display: flex; flex-wrap: wrap; gap: 2pt 14pt; font-size: 8.6pt; color: var(--ink-2); }
+  .meta b { font: 700 7.4pt 'JetBrains Mono', monospace; color: var(--orange); text-transform: uppercase; letter-spacing: .06em; margin-right: 4pt; }
+  section { margin-top: 11pt; }
+  h2 { font: 700 8pt 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .12em; color: var(--orange); margin-bottom: 5pt; display: flex; align-items: center; gap: 8pt; }
+  h2::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+  .summary { color: var(--ink-2); }
+  .job { margin-bottom: 8pt; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
+  .job h3 { font: 600 10.4pt 'Space Grotesk', sans-serif; color: var(--ink); }
+  .job h3 span { font-weight: 500; color: var(--ink-2); }
+  .period { font: 500 8pt 'JetBrains Mono', monospace; color: var(--soft); white-space: nowrap; }
+  .place { font-size: 8.4pt; color: var(--soft); margin: 1pt 0 3pt; }
+  ul { padding-left: 11pt; }
+  li { margin: 1.5pt 0; }
+  li::marker { color: var(--orange); }
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 6pt 14pt; }
+  .project { break-inside: avoid; }
+  .project h3 { font: 600 9.6pt 'Space Grotesk', sans-serif; color: var(--ink); }
+  .project .url { font: 500 7.2pt 'JetBrains Mono', monospace; color: var(--orange); overflow-wrap: anywhere; }
+  .project p { font-size: 8.6pt; }
+  .edu { display: flex; justify-content: space-between; gap: 10pt; margin-bottom: 5pt; break-inside: avoid; }
+  .edu h3 { font: 600 9.8pt 'Space Grotesk', sans-serif; color: var(--ink); }
+  .edu p { font-size: 8.6pt; }
+  .skills { display: grid; grid-template-columns: 9.5em 1fr; gap: 3pt 10pt; }
+  .skills dt { font: 600 8.8pt Inter, sans-serif; color: var(--ink); }
+  .cols { display: grid; grid-template-columns: 1fr 1.6fr; gap: 14pt; break-inside: avoid; }
+  .plain { list-style: none; padding: 0; }
+  .plain li b { color: var(--ink); font-weight: 600; }
+</style>
+</head>
+<body>
+{{body}}
+</body>
+</html>
