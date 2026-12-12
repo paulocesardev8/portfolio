@@ -1,8 +1,11 @@
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, it, expect } from 'vitest';
 import { projects } from './projects';
 import { journey, languages } from './journey';
 import { skillGroups } from './skills';
 import { contact } from './contact';
+import { classTapes, clientTapes } from './ladob';
 import { locales } from '@/i18n/config';
 import en from '@/i18n/dictionaries/en';
 import pt from '@/i18n/dictionaries/pt';
@@ -18,7 +21,7 @@ function l10ns(obj: unknown): Record<string, string>[] {
 
 describe('content', () => {
   it('every localized field has en, pt and es filled', () => {
-    const all = [...l10ns(projects), ...l10ns(journey), ...l10ns(skillGroups), ...l10ns(languages)];
+    const all = [...l10ns(projects), ...l10ns(journey), ...l10ns(skillGroups), ...l10ns(languages), ...l10ns(classTapes), ...l10ns(clientTapes)];
     expect(all.length).toBeGreaterThan(40);
     for (const t of all) for (const l of locales) expect(t[l]?.trim(), JSON.stringify(t)).toBeTruthy();
   });
@@ -30,11 +33,18 @@ describe('content', () => {
   });
 
   it('never contains the stolen LinkedIn, WhatsApp, prices or a phone number', () => {
-    const blob = JSON.stringify({ projects, journey, skillGroups, contact, en, pt, es });
+    const blob = JSON.stringify({ projects, journey, skillGroups, contact, classTapes, clientTapes, en, pt, es });
     expect(blob).not.toContain('tech-mkt');
     expect(blob).not.toContain('wa.me');
     expect(blob).not.toContain('R$');
     expect(blob).not.toMatch(/\(?\d{2}\)?\s?9\d{4}-?\d{4}/);
+  });
+
+  it('lado B has 8 class tapes and 4 client tapes, each with an image in public/', () => {
+    expect(classTapes).toHaveLength(8);
+    expect(clientTapes.map((c) => c.name)).toEqual(['Trevo Pisos e Revestimentos', 'SG Brasil Porcelanato', 'Assadão Pena Branca', 'Capital Aventuras']);
+    for (const t of [...classTapes, ...clientTapes]) expect(existsSync(join('public', t.img)), t.img).toBe(true);
+    expect(JSON.stringify(clientTapes)).not.toMatch(/\b(price|preço|precio|\/mês|\/month)\b/i);
   });
 
   it('uses the correct LinkedIn', () => {

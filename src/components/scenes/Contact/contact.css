@@ -1,0 +1,63 @@
+.marquee { overflow: hidden; background: var(--grad); color: var(--white); padding: 18px 0; }
+.marquee-track {
+  display: flex;
+  gap: 44px;
+  width: max-content;
+  white-space: nowrap;
+  animation: marquee 32s linear infinite;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  letter-spacing: -.03em;
+}
+.marquee-track .spark { color: var(--bg); }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+.contact { background: var(--grad); color: var(--white); padding-bottom: 90px; overflow: hidden; }
+.contact .marquee { background: var(--bg); }
+.contact .marquee-track .spark { color: var(--orange); }
+.contact-head { display: grid; gap: 30px; align-items: center; padding-top: 90px; }
+@media (min-width: 900px) { .contact-head { grid-template-columns: 1fr auto; } }
+.contact .sec-tag { background: rgba(0, 0, 0, .2); border-color: rgba(255, 255, 255, .25); color: var(--white); }
+.contact .sec-tag span { color: rgba(255, 255, 255, .75); }
+.contact .sec-title { font-size: clamp(2.4rem, 6vw, 5.4rem); max-width: 16ch; }
+.contact .sec-title em { background: none; color: var(--bg); -webkit-text-fill-color: currentColor; }
+.contact .sec-sub { color: rgba(255, 255, 255, .88); max-width: 62ch; }
+.badge { width: clamp(160px, 17vw, 230px); aspect-ratio: 1; position: relative; justify-self: start; }
+@media (min-width: 900px) { .badge { justify-self: end; } }
+.badge svg { width: 100%; height: 100%; animation: spin 16s linear infinite; }
+/* a lâmpada do logo */
+.bulb { position: absolute; inset: 22%; display: grid; place-items: center; border-radius: 50%; cursor: pointer; }
+.bulb svg { width: 74%; height: 74%; overflow: visible; fill: none; stroke: #4A4C52; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; transition: stroke .3s, filter .4s; }
+.bulb .glass { transition: fill .4s; }
+.bulb .rays { opacity: 0; transition: opacity .4s; }
+.bulb::before { content: ''; position: absolute; inset: -30%; border-radius: 50%; background: radial-gradient(circle, rgba(255, 176, 92, .55), rgba(255, 98, 8, 0) 65%); opacity: 0; transition: opacity .5s; pointer-events: none; }
+.bulb.lit svg { stroke: #FF8A3D; filter: drop-shadow(0 0 6px rgba(255, 138, 61, .9)) drop-shadow(0 0 18px rgba(255, 98, 8, .6)); }
+.bulb.lit .glass { fill: rgba(255, 196, 140, .22); }
+.bulb.lit .fil { stroke: #FFE2C4; }
+.bulb.lit .rays { opacity: 1; }
+.bulb.lit::before { opacity: 1; }
+.bulb.flick { animation: flick .7s steps(1) 1; }
+@keyframes flick { 0% { opacity: 1; } 12% { opacity: .25; } 22% { opacity: 1; } 34% { opacity: .4; } 46% { opacity: 1; } }
+.bulb:focus-visible { outline: 2px solid var(--white); outline-offset: 4px; }
+.contact { position: relative; }
+.contact::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(60% 50% at 80% 30%, rgba(255, 230, 190, .28), transparent 70%); opacity: 0; transition: opacity .8s; }
+.contact.lamp-on::before { opacity: 1; }
+.links { margin-top: 56px; border-top: 1px solid rgba(255, 255, 255, .4); }
+.links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, .4);
+  background: linear-gradient(var(--bg), var(--bg)) no-repeat 0 100% / 100% 0;
+  transition: background-size .45s var(--ease-out), color .3s, padding .45s var(--ease-out);
+}
+.links a .nm { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.9rem, 5.6vw, 4.2rem); letter-spacing: -.04em; line-height: 1; }
+.links a .hd { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: .03em; text-align: right; }
+.links a .hd i { font-style: normal; font-size: 22px; margin-left: 8px; }
+.links a:hover { background-size: 100% 100%; color: var(--orange-b); padding-left: 26px; padding-right: 26px; }
+@media (max-width: 640px) { .links a .hd span { display: none; } }
+.contact-line { margin-top: 14px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--white); }
+.bulb { background: none; border: 0; padding: 0; }

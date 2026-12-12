@@ -11,6 +11,9 @@ import { HowIWork } from '@/components/scenes/HowIWork/HowIWork';
 import { Work } from '@/components/scenes/Work/Work';
 import { Journey } from '@/components/scenes/Journey/Journey';
 import { Faq } from '@/components/scenes/Faq/Faq';
+import { LadoB } from '@/components/scenes/LadoB/LadoB';
+import { Contact } from '@/components/scenes/Contact/Contact';
+import { Footer } from '@/components/Footer';
 import { Skills } from '@/components/scenes/Skills/Skills';
 import { SectionProgress } from '@/components/SectionProgress/SectionProgress';
 
@@ -28,6 +31,8 @@ export default async function Home({ params }: PageProps<'/[locale]'>) {
     journey: <Journey locale={locale} t={dict.journey} num={num('journey')} />,
     skills: <Skills locale={locale} skills={dict.skills} num={num('skills')} />,
     faq: <Faq faq={dict.faq} num={num('faq')} />,
+    ladob: <LadoB locale={locale} t={dict.ladoB} num={num('ladob')} />,
+    contact: <Contact locale={locale} t={dict.contact} num={num('contact')} />,
   };
 
   return (
@@ -48,6 +53,7 @@ export default async function Home({ params }: PageProps<'/[locale]'>) {
           ),
         )}
       </main>
+      <Footer t={dict.footer} />
       <SectionProgress nav={dict.nav} />
     </>
   );
