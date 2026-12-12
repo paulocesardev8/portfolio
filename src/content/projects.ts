@@ -64,7 +64,68 @@ export const projects: Project[] = [
         es: 'Three.js cargado bajo demanda con import() dinámico, así el 3D nunca bloquea el primer renderizado.',
       },
     ],
-    shots: [],
+    shots: [
+      {
+        src: '/images/projects/sintonia-landing/01.webp',
+        alt: {
+          en: 'Hero with the scroll-driven laptop',
+          pt: 'Hero com o laptop animado pelo scroll',
+          es: 'Hero con el portátil animado por el scroll'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/sintonia-landing/02.webp',
+        alt: {
+          en: 'Client results shown as app windows on a pinned horizontal track',
+          pt: 'Resultados de clientes como janelas de app num trilho horizontal fixo',
+          es: 'Resultados de clientes como ventanas de app en un carril horizontal fijo'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/sintonia-landing/03.webp',
+        alt: {
+          en: 'Interactive keyboard: press a key to see the tool behind it',
+          pt: 'Teclado interativo: aperte uma tecla e veja a ferramenta',
+          es: 'Teclado interactivo: pulsa una tecla y ve la herramienta'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/sintonia-landing/04.webp',
+        alt: {
+          en: 'Retro TV with VHS tapes of real classes',
+          pt: 'TV retrô com fitas VHS de aulas reais',
+          es: 'TV retro con cintas VHS de clases reales'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/sintonia-landing/05.webp',
+        alt: {
+          en: 'Four-pillar method section',
+          pt: 'Seção do método de quatro pilares',
+          es: 'Sección del método de cuatro pilares'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/sintonia-landing/06.webp',
+        alt: {
+          en: 'Mobile layout of the hero',
+          pt: 'Layout mobile do hero',
+          es: 'Diseño móvil del hero'
+        },
+        width: 780,
+        height: 1688
+      }
+    ],
   },
   {
     slug: 'guides-members-app',
@@ -126,7 +187,38 @@ export const projects: Project[] = [
         es: 'En producción en mi propio negocio; el repositorio público es la versión de muestra, con guías de demostración.',
       },
     ],
-    shots: [],
+    shots: [
+      {
+        src: '/images/projects/guides-members-app/01.webp',
+        alt: {
+          en: 'Member sign-in',
+          pt: 'Login do membro',
+          es: 'Inicio de sesión del miembro'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/guides-members-app/02.webp',
+        alt: {
+          en: 'First access: buyers set a password with their purchase email',
+          pt: 'Primeiro acesso: quem comprou cria a senha com o email da compra',
+          es: 'Primer acceso: quien compró crea su contraseña con el email de la compra'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/guides-members-app/03.webp',
+        alt: {
+          en: 'Mobile sign-in',
+          pt: 'Login no celular',
+          es: 'Inicio de sesión en el móvil'
+        },
+        width: 780,
+        height: 1688
+      }
+    ],
   },
   {
     slug: 'product-review-platform',
@@ -188,7 +280,58 @@ export const projects: Project[] = [
         es: 'El mismo contrato de datos para la interfaz y para las automatizaciones externas.',
       },
     ],
-    shots: [],
+    shots: [
+      {
+        src: '/images/projects/product-review-platform/01.webp',
+        alt: {
+          en: 'Product catalog with review counts',
+          pt: 'Catálogo de produtos com contagem de avaliações',
+          es: 'Catálogo de productos con número de reseñas'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/product-review-platform/02.webp',
+        alt: {
+          en: 'Product page',
+          pt: 'Página do produto',
+          es: 'Página del producto'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/product-review-platform/03.webp',
+        alt: {
+          en: 'Rating breakdown and the sign-in prompt to leave a review',
+          pt: 'Distribuição das notas e convite para entrar e avaliar',
+          es: 'Distribución de notas e invitación a entrar para reseñar'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/product-review-platform/04.webp',
+        alt: {
+          en: 'Sign-in screen with the live review signals panel',
+          pt: 'Tela de login com o painel de sinais das avaliações',
+          es: 'Pantalla de acceso con el panel de señales de las reseñas'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/product-review-platform/05.webp',
+        alt: {
+          en: 'Mobile catalog',
+          pt: 'Catálogo no celular',
+          es: 'Catálogo en el móvil'
+        },
+        width: 780,
+        height: 1688
+      }
+    ],
   },
   {
     slug: 'sg-brasil',
@@ -251,7 +394,58 @@ export const projects: Project[] = [
         es: 'Datos de conversión disponibles desde el día del lanzamiento.',
       },
     ],
-    shots: [],
+    shots: [
+      {
+        src: '/images/projects/sg-brasil/01.webp',
+        alt: {
+          en: 'Landing page hero for premium porcelain tiles',
+          pt: 'Hero da landing page de porcelanatos de alto padrão',
+          es: 'Hero de la landing de porcelanatos de alta gama'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/sg-brasil/02.webp',
+        alt: {
+          en: 'Why choose SG Brasil: five differentiators',
+          pt: 'Por que escolher a SG Brasil: cinco diferenciais',
+          es: 'Por qué elegir SG Brasil: cinco diferenciales'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/sg-brasil/03.webp',
+        alt: {
+          en: 'Collections by room',
+          pt: 'Coleções por ambiente',
+          es: 'Colecciones por ambiente'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/sg-brasil/04.webp',
+        alt: {
+          en: 'Niche store: the cart sends the quote to WhatsApp',
+          pt: 'Loja de nichos: o carrinho envia o orçamento pro WhatsApp',
+          es: 'Tienda de nichos: el carrito envía el presupuesto a WhatsApp'
+        },
+        width: 1440,
+        height: 900
+      },
+      {
+        src: '/images/projects/sg-brasil/05.webp',
+        alt: {
+          en: 'Mobile layout',
+          pt: 'Layout mobile',
+          es: 'Diseño móvil'
+        },
+        width: 780,
+        height: 1688
+      }
+    ],
   },
 ];
 

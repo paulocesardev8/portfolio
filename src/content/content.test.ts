@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, it, expect } from 'vitest';
 import { projects } from './projects';
@@ -45,6 +45,18 @@ describe('content', () => {
     expect(clientTapes.map((c) => c.name)).toEqual(['Trevo Pisos e Revestimentos', 'SG Brasil Porcelanato', 'Assadão Pena Branca', 'Capital Aventuras']);
     for (const t of [...classTapes, ...clientTapes]) expect(existsSync(join('public', t.img)), t.img).toBe(true);
     expect(JSON.stringify(clientTapes)).not.toMatch(/\b(price|preço|precio|\/mês|\/month)\b/i);
+  });
+
+  it('every project has 3-8 screenshots, each file in public/ and at most 250 KB', () => {
+    for (const p of projects) {
+      expect(p.shots.length, p.slug).toBeGreaterThanOrEqual(3);
+      expect(p.shots.length, p.slug).toBeLessThanOrEqual(8);
+      for (const s of p.shots) {
+        const file = join('public', s.src);
+        expect(existsSync(file), s.src).toBe(true);
+        expect(statSync(file).size, s.src).toBeLessThanOrEqual(250 * 1024);
+      }
+    }
   });
 
   it('uses the correct LinkedIn', () => {
