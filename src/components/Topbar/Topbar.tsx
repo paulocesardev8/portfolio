@@ -35,7 +35,7 @@ export function Topbar({ locale, nav, home = false }: { locale: Locale; nav: Dic
 
   return (
     <header className={`topbar${scrolled ? ' is-scrolled' : ''}`} id="topbar">
-      <a href={`${base}#top`} className="brand" aria-label={nav.home}>
+      <a href={`${base}#top`} className="brand" title={nav.home}>
         <span className="brand-mark" aria-hidden="true">PC</span>
         Paulo Cesar
       </a>

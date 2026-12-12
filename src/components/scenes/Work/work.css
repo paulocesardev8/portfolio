@@ -1,7 +1,7 @@
 .cases { padding-top: 140px; }
 .cases-pin { position: relative; }
 .cases-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: 34px; }
-.cases-count { font-family: var(--font-mono); font-size: 20px; color: var(--muted); }
+.cases-count { font-family: var(--font-mono); font-size: 20px; color: var(--soft); }
 .cases-count b { color: var(--orange); font-weight: 500; }
 .cases-track { display: flex; gap: 28px; padding: 20px var(--pad) 60px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .cases-track::-webkit-scrollbar { display: none; }

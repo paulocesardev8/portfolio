@@ -23,7 +23,7 @@
 .term-body .ln { white-space: pre-wrap; word-break: break-word; }
 .term-body .ln.ans { color: #F3D2BC; max-width: 72ch; margin-bottom: 6px; }
 .term-body .pr { color: var(--crt-hi); }
-.term-body .mu { color: #9C6E52; }
+.term-body .mu { color: #B98667; }
 .term-body .am { color: var(--crt-hi); font-weight: 700; }
 .term-body a { color: var(--crt); text-decoration: underline; }
 .term-input { display: flex; gap: 8px; align-items: center; }

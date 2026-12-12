@@ -34,8 +34,8 @@ export function LadoB({ locale, t, num }: Props) {
     })),
   ];
   const groups = [
-    { key: 'classes', spine: t.classesSpine, title: t.classesTitle, small: t.classesSmall, color: '#E8621A', from: 0, to: classTapes.length },
-    { key: 'clients', spine: t.clientsSpine, title: t.clientsTitle, small: t.clientsSmall, color: '#C30147', from: classTapes.length, to: tapes.length },
+    { key: 'classes', spine: t.classesSpine, title: t.classesTitle, small: t.classesSmall, color: '#E8621A', ink: '#0A0A0B', from: 0, to: classTapes.length },
+    { key: 'clients', spine: t.clientsSpine, title: t.clientsTitle, small: t.clientsSmall, color: '#C30147', ink: '#FFFFFF', from: classTapes.length, to: tapes.length },
   ];
 
   const [openCase, setOpenCase] = useState<string | null>(null);
@@ -106,7 +106,7 @@ export function LadoB({ locale, t, num }: Props) {
                 className="case"
                 aria-expanded={openCase === g.key}
                 aria-controls={`car-${g.key}`}
-                style={{ ['--cc' as string]: g.color }}
+                style={{ ['--cc' as string]: g.color, ['--ci' as string]: g.ink }}
                 onClick={() => setOpenCase((o) => (o === g.key ? null : g.key))}
               >
                 <span className="case-spine">{g.spine}</span>
@@ -171,7 +171,7 @@ export function LadoB({ locale, t, num }: Props) {
                   onClick={() => tune(ch + 1)}
                 />
                 <div className="grille" />
-                <button type="button" className="tv-power" aria-pressed={on} aria-label={t.powerLabel} onClick={power}>POWER</button>
+                <button type="button" className="tv-power" aria-pressed={on} aria-label={`POWER · ${t.powerLabel}`} onClick={power}>POWER</button>
               </div>
             </div>
             <div className="tv-legs"><i /><i /></div>

@@ -97,7 +97,7 @@ export function Skills({ locale, skills, num }: Props) {
               </div>
             ))}
             <div className="kb-row">
-              <button type="button" aria-label={keyTools[' '].name} {...keyProps(' ')}>
+              <button type="button" aria-label={`${skills.space} ${keyTools[' '].name}`} {...keyProps(' ')}>
                 <span className="l" aria-hidden="true">{skills.space}</span>
                 <span className="t" aria-hidden="true">{keyTools[' '].name}</span>
               </button>

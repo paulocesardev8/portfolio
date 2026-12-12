@@ -1,4 +1,4 @@
-footer { background: #050505; color: var(--muted); font-family: var(--font-mono); font-size: 12px; padding: 34px 0 44px; border-top: 1px solid var(--line); }
+footer { background: #050505; color: var(--soft); font-family: var(--font-mono); font-size: 12px; padding: 34px 0 44px; border-top: 1px solid var(--line); }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 18px; justify-content: space-between; align-items: center; }
 footer a { color: var(--smoke); text-decoration: underline; text-underline-offset: 3px; }
 .foot-btns { display: flex; gap: 10px; }

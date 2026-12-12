@@ -38,7 +38,7 @@
 .case { position: relative; display: flex; align-items: stretch; min-height: 92px; text-align: left; background: linear-gradient(160deg, #1E1F22, #121315); border: 1px solid var(--line-2); border-radius: 8px; overflow: hidden; transition: transform .35s var(--ease-out), border-color .2s, box-shadow .3s; box-shadow: 0 10px 24px rgba(0, 0, 0, .35); }
 .case:hover { transform: translateY(-3px) rotate(-.6deg); border-color: var(--cc); }
 .case[aria-expanded="true"] { border-color: var(--cc); box-shadow: 0 0 0 1px var(--cc), 0 14px 30px rgba(0, 0, 0, .45); }
-.case-spine { writing-mode: vertical-rl; transform: rotate(180deg); background: var(--cc); color: var(--white); font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: .16em; padding: 10px 7px; display: grid; place-items: center; }
+.case-spine { writing-mode: vertical-rl; transform: rotate(180deg); background: var(--cc); color: var(--ci, var(--white)); font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: .16em; padding: 10px 7px; display: grid; place-items: center; }
 .case-info { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 4px; padding: 12px 14px; }
 .case-info b { font-family: var(--font-display); font-weight: 600; font-size: 15px; line-height: 1.15; color: var(--white); }
 .case-info small { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); }

@@ -20,10 +20,9 @@ export function readEnv(): Env {
   try {
     booted = sessionStorage.getItem(BOOT_KEY) === '1';
   } catch {}
-  return {
-    reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches,
-    desktop: matchMedia(DESKTOP_QUERY).matches,
-    webgl2: hasWebGL2(),
-    booted,
-  };
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const desktop = matchMedia(DESKTOP_QUERY).matches;
+  // Creating a WebGL context is expensive; only probe where the 3D laptop could be used.
+  const webgl2 = desktop && !reducedMotion && hasWebGL2();
+  return { reducedMotion, desktop, webgl2, booted };
 }
