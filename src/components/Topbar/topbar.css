@@ -1,0 +1,31 @@
+.topbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 14px var(--pad);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  transition: background .25s, border-color .25s;
+  border-bottom: 1px solid transparent;
+}
+.topbar.is-scrolled { background: rgba(10, 10, 11, .82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom-color: var(--line); }
+.brand { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 700; font-size: 16px; letter-spacing: -.01em; }
+.brand img { width: 28px; height: 28px; border-radius: 6px; }
+.nav { display: none; gap: 22px; letter-spacing: .06em; text-transform: uppercase; }
+.nav a { color: var(--soft); padding: 6px 0; transition: color .15s; }
+.nav a:hover { color: var(--orange); }
+.tb-right { display: flex; align-items: center; gap: 18px; }
+.lang { display: flex; align-items: center; padding: 3px; border: 1px solid var(--line-2); border-radius: 999px; font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; }
+.lang a { min-width: 34px; min-height: 28px; padding: 4px 9px; border: 0; border-radius: 999px; background: none; color: var(--soft); font: inherit; cursor: pointer; transition: color .15s, background .15s; }
+.lang a:hover { color: var(--white); }
+.lang a[aria-current="true"] { background: var(--orange); color: #0A0A0B; font-weight: 700; }
+.status { display: none; align-items: center; gap: 10px; font-size: 11px; letter-spacing: .08em; color: var(--soft); }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 8px rgba(34, 197, 94, .8); animation: pulse 2s ease-in-out infinite; }
+@media (min-width: 1080px) { .nav, .status { display: flex; } }
+.lang a { display: inline-grid; place-items: center; }
+.brand-mark { width: 28px; height: 28px; border-radius: 7px; display: grid; place-items: center; background: var(--grad); color: #0A0A0B; font-size: 12px; font-weight: 700; letter-spacing: 0; }
+.skip { position: fixed; left: 12px; top: -60px; z-index: 400; padding: 10px 14px; border-radius: 8px; background: var(--orange); color: #0A0A0B; font-family: var(--font-mono); font-size: 12px; transition: top .2s; }
+.skip:focus { top: 12px; }
