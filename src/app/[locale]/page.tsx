@@ -9,6 +9,7 @@ import { MotionRoot } from '@/components/MotionRoot';
 import { Hero } from '@/components/scenes/Hero/Hero';
 import { HowIWork } from '@/components/scenes/HowIWork/HowIWork';
 import { Work } from '@/components/scenes/Work/Work';
+import { Journey } from '@/components/scenes/Journey/Journey';
 import { Skills } from '@/components/scenes/Skills/Skills';
 import { SectionProgress } from '@/components/SectionProgress/SectionProgress';
 
@@ -23,6 +24,7 @@ export default async function Home({ params }: PageProps<'/[locale]'>) {
   const scenes: Partial<Record<SectionId, ReactNode>> = {
     work: <Work locale={locale} work={dict.work} num={num('work')} />,
     how: <HowIWork how={dict.how} num={num('how')} />,
+    journey: <Journey locale={locale} t={dict.journey} num={num('journey')} />,
     skills: <Skills locale={locale} skills={dict.skills} num={num('skills')} />,
   };
 
