@@ -68,30 +68,76 @@
     }
   ],
   "projects": [
-    { "name": "Sitio de Sintonia Solutions", "url": "github.com/paulocesardev8/sintonia-landing", "desc": "Landing page de la empresa con portátil 3D, escenas de scroll y tracking del lado del servidor." },
-    { "name": "Guides Members App", "url": "github.com/paulocesardev8/guides-members-app", "desc": "Área de miembros con webhooks de pago, suscripciones, créditos de IA y auditoría en el panel." },
-    { "name": "Product Review Platform", "url": "github.com/paulocesardev8/modulo-engajamento-sistema-avaliacao-produto", "desc": "Reseñas con tRPC, Supabase y n8n, más resúmenes de reseñas con IA (Mastra)." },
-    { "name": "SG Brasil Porcelanato", "url": "github.com/paulocesardev8/sg-brasil-landing-page", "desc": "Landing page y tienda de una marca de porcelanato." }
+    {
+      "name": "Sitio de Sintonia Solutions",
+      "url": "github.com/paulocesardev8/sintonia-landing",
+      "desc": "Landing page de la empresa con portátil 3D, escenas de scroll y tracking del lado del servidor."
+    },
+    {
+      "name": "Guides Members App",
+      "url": "github.com/paulocesardev8/guides-members-app",
+      "desc": "Área de miembros con webhooks de pago, suscripciones, créditos de IA y auditoría en el panel."
+    },
+    {
+      "name": "Product Review Platform",
+      "url": "github.com/paulocesardev8/modulo-engajamento-sistema-avaliacao-produto",
+      "desc": "Reseñas con tRPC, Supabase y n8n, más resúmenes de reseñas con IA (Mastra)."
+    },
+    {
+      "name": "SG Brasil Porcelanato",
+      "url": "github.com/paulocesardev8/sg-brasil-landing-page",
+      "desc": "Landing page y tienda de una marca de porcelanato."
+    }
   ],
   "education": [
-    { "degree": "Máster en Desarrollo y Gestión de Sistemas de IA", "org": "ESIC Business & Marketing School · CODERS", "period": "dic 2026 – en curso" },
-    { "degree": "Título tecnológico en Ciencia de Datos", "org": "Centro Universitário União das Américas Descomplica", "period": "2023 – nov 2026 · finalizado" }
+    {
+      "degree": "Máster en Desarrollo y Gestión de Sistemas de IA",
+      "org": "ESIC Business & Marketing School · CODERS",
+      "period": "dic 2026 – en curso"
+    },
+    {
+      "degree": "Título tecnológico en Ciencia de Datos",
+      "org": "Centro Universitário União das Américas Descomplica",
+      "period": "2023 – nov 2026 · finalizado"
+    }
   ],
   "skills": [
-    { "group": "Front-end", "items": "Next.js, React, TypeScript, JavaScript, HTML y CSS, Tailwind CSS, Three.js, rendimiento web, accesibilidad" },
-    { "group": "Back-end y datos", "items": "Node.js, Supabase, PostgreSQL, tRPC, Zod, REST y webhooks, Python · pandas" },
-    { "group": "Growth y analítica", "items": "GA4, Google Tag Manager, API de Conversiones de Meta, Meta Ads, Google Ads, SEO técnico, UTMs y atribución" },
-    { "group": "IA y herramientas", "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Git y GitHub, Vercel" }
+    {
+      "group": "Front-end",
+      "items": "Next.js, React, TypeScript, JavaScript, HTML y CSS, Tailwind CSS, Three.js, rendimiento web, accesibilidad"
+    },
+    {
+      "group": "Back-end y datos",
+      "items": "Node.js, Supabase, PostgreSQL, tRPC, Zod, REST y webhooks, Python · pandas"
+    },
+    {
+      "group": "Growth y analítica",
+      "items": "GA4, Google Tag Manager, API de Conversiones de Meta, Meta Ads, Google Ads, SEO técnico, UTMs y atribución"
+    },
+    {
+      "group": "IA y herramientas",
+      "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Git y GitHub, Vercel"
+    }
   ],
   "languages": [
-    { "name": "Portugués", "level": "nativo" },
-    { "name": "Inglés", "level": "intermedio" },
-    { "name": "Español", "level": "intermedio" }
+    {
+      "name": "Portugués",
+      "level": "nativo"
+    },
+    {
+      "name": "Inglés",
+      "level": "intermedio"
+    },
+    {
+      "name": "Español",
+      "level": "intermedio"
+    }
   ],
   "certifications": [
     "Python Fundamentals y DevOps Fundamentals · DIO",
     "GFT Start #6, lógica de programación · GFT · DIO",
     "Microsoft Copilot · Microsoft",
+    "Módulos de Ciencia de Datos: cloud computing, ciberseguridad, modelado de datos · Descomplica",
     "Especialización en tráfico pago y rendimiento digital"
   ]
 }

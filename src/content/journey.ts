@@ -127,10 +127,11 @@ export const journey: JourneyItem[] = [
 ];
 
 export const certifications: { name: L10n; issuer: string }[] = [
-  { name: { en: 'Front-end bootcamps', pt: 'Bootcamps de front-end', es: 'Bootcamps de front-end' }, issuer: 'DIO' },
-  { name: { en: 'GFT Start #6 program', pt: 'Programa GFT Start #6', es: 'Programa GFT Start #6' }, issuer: 'GFT · DIO' },
+  { name: { en: 'Python Fundamentals and DevOps Fundamentals', pt: 'Python Fundamentals e DevOps Fundamentals', es: 'Python Fundamentals y DevOps Fundamentals' }, issuer: 'DIO' },
+  { name: { en: 'GFT Start #6, programming logic', pt: 'GFT Start #6, lógica de programação', es: 'GFT Start #6, lógica de programación' }, issuer: 'GFT · DIO' },
   { name: { en: 'Microsoft Copilot', pt: 'Microsoft Copilot', es: 'Microsoft Copilot' }, issuer: 'Microsoft' },
-  { name: { en: 'Data Science modules', pt: 'Módulos de Ciência de Dados', es: 'Módulos de Ciencia de Datos' }, issuer: 'Descomplica' },
+  { name: { en: 'Data Science modules: cloud computing, cybersecurity, data modelling', pt: 'Módulos de Ciência de Dados: cloud computing, cybersecurity, modelagem de dados', es: 'Módulos de Ciencia de Datos: cloud computing, ciberseguridad, modelado de datos' }, issuer: 'Descomplica' },
+  { name: { en: 'Paid traffic and digital performance specialisation', pt: 'Especialização em tráfego pago e performance digital', es: 'Especialización en tráfico pago y rendimiento digital' }, issuer: '' },
 ];
 
 export const languages: { name: L10n; level: L10n }[] = [

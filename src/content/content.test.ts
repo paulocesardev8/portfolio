@@ -2,7 +2,8 @@ import { existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, it, expect } from 'vitest';
 import { projects } from './projects';
-import { journey, languages } from './journey';
+import { certifications, journey, languages } from './journey';
+import { readFileSync } from 'node:fs';
 import { skillGroups } from './skills';
 import { contact } from './contact';
 import { classTapes, clientTapes } from './ladob';
@@ -72,5 +73,20 @@ describe('content', () => {
 
   it('lists the journey versions newest first', () => {
     expect(journey.map((j) => j.version)).toEqual(['v6.0', 'v5.1', 'v4.0', 'v3.0', 'v2.5', 'v2.0']);
+  });
+});
+
+describe('certifications', () => {
+  it('are the same list on the site and in every CV', () => {
+    for (const l of locales) {
+      const cv: string[] = JSON.parse(readFileSync(join(process.cwd(), 'cv', `data.${l}.json`), 'utf8')).certifications;
+      const site = certifications.map((c) => (c.issuer ? `${c.name[l]} · ${c.issuer}` : c.name[l]));
+      expect(cv).toEqual(site);
+    }
+  });
+  it('cover the spec list: DIO, GFT Start #6, Microsoft Copilot and Descomplica modules', () => {
+    const all = JSON.stringify(certifications);
+    for (const s of ['DIO', 'GFT Start #6', 'Microsoft Copilot', 'Descomplica']) expect(all).toContain(s);
+    expect(all).not.toContain('bootcamps');
   });
 });

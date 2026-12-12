@@ -87,10 +87,10 @@
   top: 50%;
   width: min(40vw, 540px);
   transform: translateY(-50%);
-  opacity: 0;
-  visibility: hidden;
 }
-.panel.vis { visibility: visible; pointer-events: auto; }
+/* With JS the scroll scene fades panels in; opacity only, so screen readers always reach them. */
+.js .panel { opacity: 0; }
+.panel.vis { pointer-events: auto; }
 .panel h2 {
   font-family: var(--font-display);
   font-weight: 700;
@@ -113,6 +113,14 @@
   .panel .hide-m { display: none; }
   .panel .quote { font-size: 17px; margin-top: 10px; }
 }
+
+/* Without JS: no pin, the panels flow below the intro. */
+html:not(.js) .stage { height: auto; }
+html:not(.js) .stage-pin { position: relative; height: auto; overflow: visible; }
+html:not(.js) .panels { position: relative; inset: auto; padding: calc(100vh + 24px) var(--pad) 64px; display: grid; gap: 64px; }
+html:not(.js) .panel { position: static; width: auto; max-width: 640px; transform: none; }
+html:not(.js) .rig { top: 50vh; }
+@media (max-width: 899px) { html:not(.js) .rig { display: none; } }
 
 /* ----- o laptop (grafite + tela âmbar) ----- */
 .rig {

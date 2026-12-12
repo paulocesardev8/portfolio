@@ -187,6 +187,24 @@ export function LadoB({ locale, t, num }: Props) {
           </p>
         </div>
       </div>
+
+      <noscript>
+        <div className="wrap ladob-noscript">
+          {groups.map((g) => (
+            <div key={g.key}>
+              <h3>{g.title}</h3>
+              <ul>
+                {tapes.slice(g.from, g.to).map((tp) => (
+                  <li key={tp.id}>
+                    <b>{tp.title}</b> · {tp.sub}
+                    {tp.caption && <> — {tp.caption}</>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </noscript>
     </section>
   );
 }

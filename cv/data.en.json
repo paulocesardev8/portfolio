@@ -68,30 +68,76 @@
     }
   ],
   "projects": [
-    { "name": "Sintonia Solutions site", "url": "github.com/paulocesardev8/sintonia-landing", "desc": "Company landing page with a 3D laptop, scroll scenes and server-side tracking." },
-    { "name": "Guides Members App", "url": "github.com/paulocesardev8/guides-members-app", "desc": "Members area with payment webhooks, subscriptions, AI credits and admin audit." },
-    { "name": "Product Review Platform", "url": "github.com/paulocesardev8/modulo-engajamento-sistema-avaliacao-produto", "desc": "Reviews with tRPC, Supabase and n8n, plus AI review summaries (Mastra)." },
-    { "name": "SG Brasil Porcelanato", "url": "github.com/paulocesardev8/sg-brasil-landing-page", "desc": "Landing page and store for a porcelain tile brand." }
+    {
+      "name": "Sintonia Solutions site",
+      "url": "github.com/paulocesardev8/sintonia-landing",
+      "desc": "Company landing page with a 3D laptop, scroll scenes and server-side tracking."
+    },
+    {
+      "name": "Guides Members App",
+      "url": "github.com/paulocesardev8/guides-members-app",
+      "desc": "Members area with payment webhooks, subscriptions, AI credits and admin audit."
+    },
+    {
+      "name": "Product Review Platform",
+      "url": "github.com/paulocesardev8/modulo-engajamento-sistema-avaliacao-produto",
+      "desc": "Reviews with tRPC, Supabase and n8n, plus AI review summaries (Mastra)."
+    },
+    {
+      "name": "SG Brasil Porcelanato",
+      "url": "github.com/paulocesardev8/sg-brasil-landing-page",
+      "desc": "Landing page and store for a porcelain tile brand."
+    }
   ],
   "education": [
-    { "degree": "Master in Development and Management of AI Systems", "org": "ESIC Business & Marketing School · CODERS", "period": "Dec 2026 – in progress" },
-    { "degree": "Technology degree in Data Science", "org": "Centro Universitário União das Américas Descomplica", "period": "2023 – Nov 2026 · completed" }
+    {
+      "degree": "Master in Development and Management of AI Systems",
+      "org": "ESIC Business & Marketing School · CODERS",
+      "period": "Dec 2026 – in progress"
+    },
+    {
+      "degree": "Technology degree in Data Science",
+      "org": "Centro Universitário União das Américas Descomplica",
+      "period": "2023 – Nov 2026 · completed"
+    }
   ],
   "skills": [
-    { "group": "Front-end", "items": "Next.js, React, TypeScript, JavaScript, HTML & CSS, Tailwind CSS, Three.js, web performance, accessibility" },
-    { "group": "Back-end & data", "items": "Node.js, Supabase, PostgreSQL, tRPC, Zod, REST & webhooks, Python · pandas" },
-    { "group": "Growth & analytics", "items": "GA4, Google Tag Manager, Meta Conversions API, Meta Ads, Google Ads, technical SEO, UTMs & attribution" },
-    { "group": "AI & tools", "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Git & GitHub, Vercel" }
+    {
+      "group": "Front-end",
+      "items": "Next.js, React, TypeScript, JavaScript, HTML & CSS, Tailwind CSS, Three.js, web performance, accessibility"
+    },
+    {
+      "group": "Back-end & data",
+      "items": "Node.js, Supabase, PostgreSQL, tRPC, Zod, REST & webhooks, Python · pandas"
+    },
+    {
+      "group": "Growth & analytics",
+      "items": "GA4, Google Tag Manager, Meta Conversions API, Meta Ads, Google Ads, technical SEO, UTMs & attribution"
+    },
+    {
+      "group": "AI & tools",
+      "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Git & GitHub, Vercel"
+    }
   ],
   "languages": [
-    { "name": "Portuguese", "level": "native" },
-    { "name": "English", "level": "intermediate" },
-    { "name": "Spanish", "level": "intermediate" }
+    {
+      "name": "Portuguese",
+      "level": "native"
+    },
+    {
+      "name": "English",
+      "level": "intermediate"
+    },
+    {
+      "name": "Spanish",
+      "level": "intermediate"
+    }
   ],
   "certifications": [
     "Python Fundamentals and DevOps Fundamentals · DIO",
     "GFT Start #6, programming logic · GFT · DIO",
     "Microsoft Copilot · Microsoft",
+    "Data Science modules: cloud computing, cybersecurity, data modelling · Descomplica",
     "Paid traffic and digital performance specialisation"
   ]
 }

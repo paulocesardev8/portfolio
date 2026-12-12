@@ -67,7 +67,7 @@ export const clientTapes: ClientTape[] = [
   },
   {
     name: 'Capital Aventuras',
-    img: `${d}case-capav.webp`, width: 560, height: 560,
+    img: `${d}case-capav.webp`, width: 560, height: 405,
     kind: { en: 'Freelance + classes · tourism', pt: 'Freelance + aulas · turismo', es: 'Freelance + clases · turismo' },
     result: {
       en: 'Tour agency. Creatives and campaigns for destinations like Caldas Novas and Porto Seguro, plus classes so the team can run it on their own.',

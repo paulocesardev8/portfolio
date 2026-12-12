@@ -4,6 +4,7 @@ import { useEffect } from 'react';
 import Lenis from 'lenis';
 import { goTo, measureAll, setLenis } from '@/motion/engine';
 import { pageTop } from '@/motion/math';
+import { focusTarget } from '@/motion/focus';
 
 /** Starts smooth scrolling (unless reduced motion) and smooth in-page anchor navigation. */
 export function MotionRoot() {
@@ -23,7 +24,7 @@ export function MotionRoot() {
       e.preventDefault();
       history.replaceState(null, '', `#${id}`);
       goTo(id === 'top' ? 0 : pageTop(target) - 64);
-      target.focus?.({ preventScroll: true });
+      focusTarget(target);
     };
     document.addEventListener('click', onClick);
     measureAll();
