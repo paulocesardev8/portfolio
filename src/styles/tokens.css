@@ -1,0 +1,35 @@
+:root {
+  --bg: #0A0A0B;
+  --bg-2: #111214;
+  --card: #1F2123;
+  --black: #000;
+  --line: rgba(255, 255, 255, .08);
+  --line-2: rgba(255, 255, 255, .15);
+  --white: #FFFFFF;
+  --smoke: #E5E5E5;
+  --soft: #A1A1AA;
+  --muted: #71717A;
+  --success: #22C55E;
+
+  --orange: #E8621A;
+  --orange-b: #FF6208;
+  --raspberry: #C30147;
+  --grad: linear-gradient(135deg, #C30147 0%, #E8621A 55%, #FF6208 100%);
+  --grad-btn: linear-gradient(135deg, #E8621A 0%, #FF6208 100%);
+  --card-grad: linear-gradient(180deg, #1F2123 0%, #0A0A0B 100%);
+
+  /* monitor "âmbar": o CRT na cor da marca */
+  --crt: #FF8A3D;
+  --crt-hi: #FFD9BF;
+  --crt-pink: #FF4F8B;
+  --crt-bg: #120904;
+  --crt-glow: rgba(255, 122, 26, .5);
+
+  --font-display: var(--ff-display), system-ui, sans-serif;
+  --font-body: var(--ff-body), system-ui, sans-serif;
+  --font-mono: var(--ff-mono), ui-monospace, 'Courier New', monospace;
+
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --pad: 20px;
+}
+@media (min-width: 900px) { :root { --pad: 48px; } }
