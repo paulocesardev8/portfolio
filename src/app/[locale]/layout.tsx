@@ -4,6 +4,7 @@ import { isLocale, locales } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { SITE_URL, alternatesFor, htmlLang } from '@/lib/site';
 import { fontVars } from '../fonts';
+import { introScript } from '@/motion/intro';
 import '../globals.css';
 
 export const dynamicParams = false;
@@ -29,16 +30,13 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
   };
 }
 
-/** Marks JS as available before paint, so reveal styles never hide content when JS is off. */
-const jsFlag = "document.documentElement.classList.add('js')";
-
 export default async function LocaleLayout({ children, params }: LayoutProps<'/[locale]'>) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   return (
     <html lang={htmlLang[locale]} className={fontVars} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: jsFlag }} />
+        <script dangerouslySetInnerHTML={{ __html: introScript }} />
       </head>
       <body>{children}</body>
     </html>

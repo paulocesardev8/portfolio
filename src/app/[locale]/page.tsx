@@ -3,6 +3,9 @@ import { isLocale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { Topbar } from '@/components/Topbar/Topbar';
 import { SECTION_IDS } from '@/lib/sections';
+import { Boot } from '@/components/Boot/Boot';
+import { MotionRoot } from '@/components/MotionRoot';
+import { SectionProgress } from '@/components/SectionProgress/SectionProgress';
 
 export default async function Home({ params }: PageProps<'/[locale]'>) {
   const { locale } = await params;
@@ -10,6 +13,8 @@ export default async function Home({ params }: PageProps<'/[locale]'>) {
   const dict = getDictionary(locale);
   return (
     <>
+      <Boot dict={dict.boot} />
+      <MotionRoot />
       <a className="skip" href="#about">{dict.nav.skip}</a>
       <Topbar locale={locale} nav={dict.nav} home />
       <main id="main">
@@ -19,6 +24,7 @@ export default async function Home({ params }: PageProps<'/[locale]'>) {
           </section>
         ))}
       </main>
+      <SectionProgress nav={dict.nav} />
     </>
   );
 }
