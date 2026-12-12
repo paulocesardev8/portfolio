@@ -1,0 +1,258 @@
+import type { Project } from './types';
+
+const gh = 'https://github.com/paulocesardev8/';
+
+export const projects: Project[] = [
+  {
+    slug: 'sintonia-landing',
+    exe: 'sintonia.exe',
+    repo: `${gh}sintonia-landing`,
+    live: 'https://sintoniasolutions.com.br',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Three.js', 'Lenis', 'Vercel Functions', 'Meta Conversions API', 'Trello API'],
+    featured: true,
+    title: {
+      en: 'Sintonia Solutions: landing page & server-side tracking',
+      pt: 'Sintonia Solutions: landing page e tracking server-side',
+      es: 'Sintonia Solutions: landing page y tracking en servidor',
+    },
+    kind: {
+      en: 'Landing page · tracking · serverless',
+      pt: 'Landing page · tracking · serverless',
+      es: 'Landing page · tracking · serverless',
+    },
+    oneLiner: {
+      en: 'A framework-free landing page with a lazy 3D laptop, lead capture and server-side purchase tracking.',
+      pt: 'Landing page sem framework, com laptop 3D sob demanda, captura de leads e tracking de compra no servidor.',
+      es: 'Landing page sin framework, con un portátil 3D bajo demanda, captura de leads y tracking de compras en el servidor.',
+    },
+    problem: {
+      en: 'A service business needs a page that loads fast on mobile, looks premium and tells the ad platforms which visitors became leads and customers. Browser-only pixels lose a large share of events to ad blockers, iOS privacy rules and closed tabs.',
+      pt: 'Um negócio de serviços precisa de uma página que carregue rápido no celular, pareça premium e diga às plataformas de anúncio quais visitantes viraram leads e clientes. Pixel só no navegador perde boa parte dos eventos com bloqueadores, regras de privacidade do iOS e abas fechadas.',
+      es: 'Un negocio de servicios necesita una página que cargue rápido en el móvil, se vea premium y diga a las plataformas de anuncios qué visitantes se convirtieron en leads y clientes. Un píxel solo en el navegador pierde muchos eventos por bloqueadores, las reglas de privacidad de iOS y pestañas cerradas.',
+    },
+    solution: [
+      {
+        en: 'Hand-written HTML, CSS and JavaScript tuned for Core Web Vitals, with scroll-driven scenes and smooth scrolling.',
+        pt: 'HTML, CSS e JavaScript escritos à mão e ajustados para os Core Web Vitals, com cenas guiadas pela rolagem e rolagem suave.',
+        es: 'HTML, CSS y JavaScript escritos a mano y ajustados para los Core Web Vitals, con escenas guiadas por el scroll y desplazamiento suave.',
+      },
+      {
+        en: 'A lead form backed by a Vercel Function that creates a CRM card with UTMs, fbclid and gclid.',
+        pt: 'Formulário de lead com uma Vercel Function que cria um card no CRM com UTMs, fbclid e gclid.',
+        es: 'Formulario de leads con una Vercel Function que crea una tarjeta en el CRM con UTMs, fbclid y gclid.',
+      },
+      {
+        en: 'A payment webhook that hashes customer data with SHA-256 and sends a server-side Purchase event to the Meta Conversions API.',
+        pt: 'Webhook de pagamento que aplica hash SHA-256 nos dados do cliente e envia um evento Purchase pela API de Conversões da Meta.',
+        es: 'Webhook de pago que aplica hash SHA-256 a los datos del cliente y envía un evento Purchase del lado del servidor a la API de Conversiones de Meta.',
+      },
+    ],
+    results: [
+      {
+        en: 'Hero video cut by ~90% (16 MB → 1.6 MB), with a poster image and immutable caching.',
+        pt: 'Vídeo do hero ~90% menor (16 MB → 1,6 MB), com imagem de capa e cache imutável.',
+        es: 'Video del hero ~90 % más ligero (16 MB → 1,6 MB), con imagen de portada y caché inmutable.',
+      },
+      {
+        en: 'Event Match Quality raised from ~6 → ~9 with Advanced Matching on the Lead event.',
+        pt: 'Qualidade de correspondência de eventos subiu de ~6 → ~9 com a correspondência avançada no evento Lead.',
+        es: 'La calidad de coincidencia de eventos pasó de ~6 → ~9 con la coincidencia avanzada en el evento Lead.',
+      },
+      {
+        en: 'Three.js loaded on demand through dynamic import(), so 3D never blocks the first render.',
+        pt: 'Three.js carregado sob demanda com import() dinâmico, então o 3D nunca trava a primeira renderização.',
+        es: 'Three.js cargado bajo demanda con import() dinámico, así el 3D nunca bloquea el primer renderizado.',
+      },
+    ],
+    shots: [],
+  },
+  {
+    slug: 'guides-members-app',
+    exe: 'members-app.exe',
+    repo: `${gh}guides-members-app`,
+    stack: ['Next.js 16', 'TypeScript', 'Supabase', 'OpenAI', 'Resend', 'jose', 'bcrypt'],
+    featured: true,
+    title: {
+      en: 'Guides Members App: payments, AI assistant & admin',
+      pt: 'Área de membros: pagamentos, assistente de IA e admin',
+      es: 'App de miembros: pagos, asistente de IA y admin',
+    },
+    kind: {
+      en: 'Full-stack · in production',
+      pt: 'Full-stack · em produção',
+      es: 'Full-stack · en producción',
+    },
+    oneLiner: {
+      en: 'A production members area where a payment webhook creates the account, unlocks the guides and meters an AI assistant by plan.',
+      pt: 'Área de membros em produção: o webhook de pagamento cria a conta, libera os guias e controla um assistente de IA por plano.',
+      es: 'Área de miembros en producción: el webhook de pago crea la cuenta, desbloquea las guías y controla un asistente de IA por plan.',
+    },
+    problem: {
+      en: 'Selling digital guides meant creating accounts by hand, sending passwords by email and revoking access after refunds. Every manual step was a chance to grant the wrong access or forget a customer.',
+      pt: 'Vender guias digitais exigia criar contas na mão, mandar senha por e-mail e tirar o acesso depois de reembolsos. Cada passo manual era uma chance de liberar o acesso errado ou esquecer um cliente.',
+      es: 'Vender guías digitales obligaba a crear cuentas a mano, enviar contraseñas por correo y quitar el acceso tras los reembolsos. Cada paso manual era una oportunidad de dar un acceso equivocado u olvidar a un cliente.',
+    },
+    solution: [
+      {
+        en: 'A checkout webhook that handles purchases, refunds, chargebacks and the full subscription lifecycle, with two-factor webhook authentication.',
+        pt: 'Webhook do checkout que trata compra, reembolso, chargeback e todo o ciclo da assinatura, com autenticação do webhook em dois fatores.',
+        es: 'Webhook del checkout que gestiona compras, reembolsos, contracargos y todo el ciclo de la suscripción, con autenticación del webhook en dos factores.',
+      },
+      {
+        en: 'Email and password login with bcrypt hashes and a signed, httpOnly JWT session cookie checked in middleware.',
+        pt: 'Login com e-mail e senha, hash bcrypt e sessão em cookie JWT assinado e httpOnly, verificada no middleware.',
+        es: 'Inicio de sesión con correo y contraseña, hash bcrypt y sesión en una cookie JWT firmada y httpOnly, verificada en el middleware.',
+      },
+      {
+        en: 'An AI assistant on the OpenAI API with plan-based monthly credits, and an admin panel with search, access control and an audit log.',
+        pt: 'Assistente de IA com a API da OpenAI e créditos mensais por plano, e painel admin com busca, controle de acesso e log de auditoria.',
+        es: 'Asistente de IA con la API de OpenAI y créditos mensuales por plan, y un panel de administración con búsqueda, control de acceso y registro de auditoría.',
+      },
+    ],
+    results: [
+      {
+        en: 'Idempotent webhook: every event is stored with a dedup key, so retries never grant or revoke access twice.',
+        pt: 'Webhook idempotente: cada evento é salvo com uma chave de deduplicação, então retentativas nunca liberam nem tiram acesso duas vezes.',
+        es: 'Webhook idempotente: cada evento se guarda con una clave de deduplicación, así los reintentos nunca dan ni quitan acceso dos veces.',
+      },
+      {
+        en: 'From payment to account, unlocked guides and welcome email with no manual step.',
+        pt: 'Do pagamento à conta criada, guias liberados e e-mail de boas-vindas sem nenhum passo manual.',
+        es: 'Del pago a la cuenta creada, las guías desbloqueadas y el correo de bienvenida sin ningún paso manual.',
+      },
+      {
+        en: 'Running in production for my own business; the public repository is the showcase version with demo guides.',
+        pt: 'Rodando em produção no meu próprio negócio; o repositório público é a versão de vitrine, com guias de demonstração.',
+        es: 'En producción en mi propio negocio; el repositorio público es la versión de muestra, con guías de demostración.',
+      },
+    ],
+    shots: [],
+  },
+  {
+    slug: 'product-review-platform',
+    exe: 'reviews.exe',
+    repo: `${gh}modulo-engajamento-sistema-avaliacao-produto`,
+    stack: ['Next.js 16', 'tRPC', 'Supabase', 'Zod', 'Mastra', 'OpenAI', 'n8n', 'Tailwind CSS'],
+    featured: true,
+    title: {
+      en: 'Product Review & Engagement Platform',
+      pt: 'Plataforma de avaliação e engajamento de produtos',
+      es: 'Plataforma de reseñas y engagement de productos',
+    },
+    kind: {
+      en: 'Full-stack · AI · automation',
+      pt: 'Full-stack · IA · automação',
+      es: 'Full-stack · IA · automatización',
+    },
+    oneLiner: {
+      en: 'Users review products, n8n reacts to every new review and an AI agent summarizes what customers are saying.',
+      pt: 'Usuários avaliam produtos, o n8n reage a cada nova avaliação e um agente de IA resume o que os clientes estão dizendo.',
+      es: 'Los usuarios reseñan productos, n8n reacciona a cada nueva reseña y un agente de IA resume lo que dicen los clientes.',
+    },
+    problem: {
+      en: 'Product teams collect reviews but rarely read all of them, and negative feedback gets lost among the positive ones.',
+      pt: 'Times de produto coletam avaliações, mas raramente leem todas, e o feedback negativo se perde no meio dos positivos.',
+      es: 'Los equipos de producto recogen reseñas pero rara vez las leen todas, y los comentarios negativos se pierden entre los positivos.',
+    },
+    solution: [
+      {
+        en: 'A type-safe API with tRPC routers for the UI and REST endpoints under /api/v1 for external integrations, validated end to end with Zod.',
+        pt: 'API tipada com rotas tRPC para a interface e endpoints REST em /api/v1 para integrações externas, validada de ponta a ponta com Zod.',
+        es: 'API tipada con routers tRPC para la interfaz y endpoints REST en /api/v1 para integraciones externas, validada de punta a punta con Zod.',
+      },
+      {
+        en: 'An n8n workflow fired on every new review, with a separate branch for low scores (≤ 2).',
+        pt: 'Fluxo no n8n disparado a cada nova avaliação, com um ramo separado para notas baixas (≤ 2).',
+        es: 'Un flujo de n8n que se dispara con cada nueva reseña, con una rama aparte para puntuaciones bajas (≤ 2).',
+      },
+      {
+        en: 'A Mastra agent on gpt-4o-mini that turns all the reviews of a product into a short summary on the product page.',
+        pt: 'Um agente Mastra com gpt-4o-mini que transforma todas as avaliações de um produto num resumo curto na página do produto.',
+        es: 'Un agente de Mastra con gpt-4o-mini que convierte todas las reseñas de un producto en un resumen breve en su página.',
+      },
+    ],
+    results: [
+      {
+        en: 'Negative reviews are routed automatically instead of waiting for someone to read them.',
+        pt: 'Avaliações negativas são encaminhadas automaticamente, sem esperar alguém ler.',
+        es: 'Las reseñas negativas se enrutan automáticamente, sin esperar a que alguien las lea.',
+      },
+      {
+        en: 'One AI summary per product instead of dozens of individual reviews.',
+        pt: 'Um resumo por IA por produto, no lugar de dezenas de avaliações soltas.',
+        es: 'Un resumen con IA por producto, en lugar de decenas de reseñas sueltas.',
+      },
+      {
+        en: 'Same data contract for the UI and for external automations.',
+        pt: 'O mesmo contrato de dados para a interface e para as automações externas.',
+        es: 'El mismo contrato de datos para la interfaz y para las automatizaciones externas.',
+      },
+    ],
+    shots: [],
+  },
+  {
+    slug: 'sg-brasil',
+    exe: 'sg-brasil.exe',
+    repo: `${gh}sg-brasil-landing-page`,
+    live: 'https://sg-brasil-landing-page.vercel.app',
+    stack: ['Next.js', 'React', 'Tailwind CSS', 'Static export', 'Meta Pixel'],
+    featured: true,
+    title: {
+      en: 'SG Brasil Porcelanato: landing page & niche store',
+      pt: 'SG Brasil Porcelanato: landing page e loja de nichos',
+      es: 'SG Brasil Porcelanato: landing page y tienda de nichos',
+    },
+    kind: {
+      en: 'Client project · Next.js',
+      pt: 'Projeto de cliente · Next.js',
+      es: 'Proyecto de cliente · Next.js',
+    },
+    oneLiner: {
+      en: 'A premium landing page for a porcelain tile brand, plus a small store whose cart turns into a quote request.',
+      pt: 'Landing page de alto padrão para uma marca de porcelanato, com uma loja de nichos cujo carrinho vira pedido de orçamento.',
+      es: 'Una landing page premium para una marca de porcelanato, con una pequeña tienda cuyo carrito se convierte en una solicitud de presupuesto.',
+    },
+    problem: {
+      en: 'A porcelain tile manufacturer was running paid traffic to pages that did not show the product the way it deserved, and had no simple way to collect quote requests.',
+      pt: 'Uma fábrica de porcelanato mandava tráfego pago para páginas que não mostravam o produto como ele merecia, e não tinha um jeito simples de receber pedidos de orçamento.',
+      es: 'Un fabricante de porcelanato enviaba tráfico pagado a páginas que no mostraban el producto como merecía, y no tenía una forma sencilla de recibir solicitudes de presupuesto.',
+    },
+    solution: [
+      {
+        en: 'A Next.js and Tailwind landing page showcasing large-format, marble and wood-look tiles.',
+        pt: 'Landing page em Next.js e Tailwind mostrando porcelanatos de grande formato, marmorizados e amadeirados.',
+        es: 'Una landing page con Next.js y Tailwind que muestra porcelanatos de gran formato, marmolados y efecto madera.',
+      },
+      {
+        en: 'A niche store with a cart that closes the quote with the sales team.',
+        pt: 'Uma loja de nichos com carrinho que fecha o orçamento com o time de vendas.',
+        es: 'Una tienda de nichos con un carrito que cierra el presupuesto con el equipo de ventas.',
+      },
+      {
+        en: 'Static export for shared hosting, with the Meta Pixel installed from day one.',
+        pt: 'Exportação estática para hospedagem compartilhada, com o Pixel da Meta instalado desde o primeiro dia.',
+        es: 'Exportación estática para hosting compartido, con el Píxel de Meta instalado desde el primer día.',
+      },
+    ],
+    results: [
+      {
+        en: 'Ads now land on a page built for the product and the campaign.',
+        pt: 'Os anúncios agora caem numa página feita para o produto e para a campanha.',
+        es: 'Los anuncios ahora llegan a una página hecha para el producto y la campaña.',
+      },
+      {
+        en: 'Quote requests arrive with the chosen products already listed.',
+        pt: 'Os pedidos de orçamento chegam com os produtos escolhidos já listados.',
+        es: 'Las solicitudes de presupuesto llegan con los productos elegidos ya listados.',
+      },
+      {
+        en: 'Conversion data available from launch day.',
+        pt: 'Dados de conversão disponíveis desde o dia do lançamento.',
+        es: 'Datos de conversión disponibles desde el día del lanzamiento.',
+      },
+    ],
+    shots: [],
+  },
+];
+
+export const projectBySlug = (slug: string) => projects.find((p) => p.slug === slug);

@@ -1,0 +1,54 @@
+import { describe, it, expect } from 'vitest';
+import { projects } from './projects';
+import { journey, languages } from './journey';
+import { skillGroups } from './skills';
+import { contact } from './contact';
+import { locales } from '@/i18n/config';
+import en from '@/i18n/dictionaries/en';
+import pt from '@/i18n/dictionaries/pt';
+import es from '@/i18n/dictionaries/es';
+
+function l10ns(obj: unknown): Record<string, string>[] {
+  if (obj === null || typeof obj !== 'object') return [];
+  const o = obj as Record<string, unknown>;
+  const keys = Object.keys(o);
+  if (keys.length === 3 && locales.every((l) => typeof o[l] === 'string')) return [o as Record<string, string>];
+  return Object.values(o).flatMap(l10ns);
+}
+
+describe('content', () => {
+  it('every localized field has en, pt and es filled', () => {
+    const all = [...l10ns(projects), ...l10ns(journey), ...l10ns(skillGroups), ...l10ns(languages)];
+    expect(all.length).toBeGreaterThan(40);
+    for (const t of all) for (const l of locales) expect(t[l]?.trim(), JSON.stringify(t)).toBeTruthy();
+  });
+
+  it('has the four project slugs in order', () => {
+    expect(projects.map((p) => p.slug)).toEqual([
+      'sintonia-landing', 'guides-members-app', 'product-review-platform', 'sg-brasil',
+    ]);
+  });
+
+  it('never contains the stolen LinkedIn, WhatsApp, prices or a phone number', () => {
+    const blob = JSON.stringify({ projects, journey, skillGroups, contact, en, pt, es });
+    expect(blob).not.toContain('tech-mkt');
+    expect(blob).not.toContain('wa.me');
+    expect(blob).not.toContain('R$');
+    expect(blob).not.toMatch(/\(?\d{2}\)?\s?9\d{4}-?\d{4}/);
+  });
+
+  it('uses the correct LinkedIn', () => {
+    expect(contact.linkedin).toBe('https://www.linkedin.com/in/paulo-cesar-techmkt/');
+  });
+
+  it('keeps the Sintonia landing numbers from the case study', () => {
+    const p = projects.find((x) => x.slug === 'sintonia-landing')!;
+    const text = p.results.map((r) => r.en).join(' ');
+    expect(text).toContain('16 MB → 1.6 MB');
+    expect(text).toContain('~6 → ~9');
+  });
+
+  it('lists the journey versions newest first', () => {
+    expect(journey.map((j) => j.version)).toEqual(['v6.0', 'v5.1', 'v4.0', 'v3.0', 'v2.5', 'v2.0']);
+  });
+});
