@@ -73,8 +73,6 @@ const es: Dictionary = {
         tag: 'qué esperar',
         title: 'Tres hábitos. <em>Un principio.</em>',
         body: 'Primero medir, después decidir:',
-        extra: 'Cambios pequeños y fáciles de revisar, con pruebas donde la lógica es delicada.',
-        quote: 'Medir, publicar, volver a medir.',
       },
     ],
     habits: [

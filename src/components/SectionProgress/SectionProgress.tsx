@@ -28,7 +28,9 @@ export function SectionProgress({ nav }: { nav: Dictionary['nav'] }) {
     });
     const el = list[idx];
     const top = pageTop(el);
-    const h = el.offsetHeight;
+    // An anchor with no height (e.g. #about inside the hero stage) runs to the end of its section.
+    const box = el.offsetHeight < 2 ? (el.closest('section') ?? el) : el;
+    const h = Math.max(1, pageTop(box) + box.offsetHeight - top);
     const p = clamp(h > vh * 1.4 ? (y - top) / Math.max(1, h - vh) : (mid - top) / Math.max(1, h), 0, 1);
     bar.current!.style.transform = `scaleX(${p.toFixed(3)})`;
     pct.current!.textContent = `${Math.round(p * 100)}%`;

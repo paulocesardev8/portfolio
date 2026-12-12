@@ -72,8 +72,6 @@ const en = {
         tag: 'what to expect',
         title: 'Three habits. <em>One principle.</em>',
         body: 'Measure first, then decide:',
-        extra: 'Small, reviewable changes, with tests where the logic is tricky.',
-        quote: 'Measure, ship, measure again.',
       },
     ],
     habits: [

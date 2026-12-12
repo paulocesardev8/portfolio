@@ -5,7 +5,7 @@ export const introScript = `(function(){var d=document.documentElement;d.classLi
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,desk=matchMedia('${DESKTOP_QUERY}').matches,seen=false;
 try{seen=sessionStorage.getItem('${BOOT_KEY}')==='1'}catch(e){}
 if(desk&&!rm&&!seen){d.classList.add('booting');setTimeout(function(){if(d.classList.contains('booting')){d.classList.remove('booting');d.classList.add('intro','intro-done')}},4500)}
-else{d.classList.add('intro');setTimeout(function(){d.classList.add('intro-done')},rm?0:1700)}})()`;
+else{window.__pfIntroAt=performance.now();d.classList.add('intro');setTimeout(function(){d.classList.add('intro-done')},rm?0:1700)}})()`;
 
 export const INTRO_EVENT = 'pf:intro';
 
@@ -17,6 +17,7 @@ export function startIntro() {
   } catch {}
   d.classList.remove('booting');
   d.classList.add('intro');
+  (window as { __pfIntroAt?: number }).__pfIntroAt = performance.now();
   window.dispatchEvent(new Event(INTRO_EVENT));
   window.setTimeout(() => d.classList.add('intro-done'), 1700);
 }
