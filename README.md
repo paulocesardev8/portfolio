@@ -2,7 +2,7 @@
 
 Personal site of **Paulo Cesar**, Front-end Developer & Growth Engineer based in Brazil (UTC-3), open to remote work.
 
-**Live:** deploy in progress. Available in English (`/en`), Português (`/pt`) and Español (`/es`).
+**Live:** https://portfolio-paulo-nine.vercel.app · available in [English](https://portfolio-paulo-nine.vercel.app/en), [Português](https://portfolio-paulo-nine.vercel.app/pt) and [Español](https://portfolio-paulo-nine.vercel.app/es)
 
 The site is one long scroll of "scenes": a 3D laptop hero, a horizontal track of case studies, a changelog of my career, a keyboard of tools, a recruiter FAQ you can type into like a terminal, a retro TV with the classes I teach and the clients I work with, and a contact section. Each project has its own page with screenshots.
 
