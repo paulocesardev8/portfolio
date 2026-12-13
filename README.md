@@ -38,7 +38,7 @@ npm test
 npm run build && npm start
 ```
 
-Set `NEXT_PUBLIC_SITE_URL` to the deployed URL so canonical links and Open Graph images point to it.
+On Vercel the public URL is read from `VERCEL_PROJECT_PRODUCTION_URL`; set `NEXT_PUBLIC_SITE_URL` to override it (for example with a custom domain). For the CV header link, run `PORTFOLIO_URL=https://your-domain npm run cv`.
 
 ## CV
 

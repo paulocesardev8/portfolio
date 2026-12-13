@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { SITE_URL, alternatesFor, swapLocale } from './site';
+import { SITE_URL, alternatesFor, resolveSiteUrl, swapLocale } from './site';
 
 describe('alternatesFor', () => {
   it('builds canonical and hreflang URLs', () => {
@@ -21,4 +21,16 @@ describe('swapLocale', () => {
     ['/pt/', 'es', '/es/'],
     ['/', 'pt', '/pt'],
   ])('%s -> %s', (from, to, want) => expect(swapLocale(from, to as 'en')).toBe(want));
+});
+
+describe('resolveSiteUrl', () => {
+  it('prefers NEXT_PUBLIC_SITE_URL and strips the trailing slash', () => {
+    expect(resolveSiteUrl({ NEXT_PUBLIC_SITE_URL: 'https://paulo.dev/', VERCEL_PROJECT_PRODUCTION_URL: 'x.vercel.app' })).toBe('https://paulo.dev');
+  });
+  it('falls back to the production URL Vercel assigns', () => {
+    expect(resolveSiteUrl({ VERCEL_PROJECT_PRODUCTION_URL: 'portfolio-abc.vercel.app' })).toBe('https://portfolio-abc.vercel.app');
+  });
+  it('never guesses a public domain', () => {
+    expect(resolveSiteUrl({})).toBe('http://localhost:3000');
+  });
 });

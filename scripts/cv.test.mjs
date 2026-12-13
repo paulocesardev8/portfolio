@@ -54,6 +54,11 @@ describe('CV', () => {
         expect(jobs).toMatch(/Jun.*2024|jun.*2024/);
       });
 
+      it('links the portfolio only when its URL is known', () => {
+        expect(html).not.toContain('paulocesar-portfolio');
+        expect(renderCv(data, email, 'https://example.dev')).toContain('https://example.dev/' + lang);
+      });
+
       it('has a built PDF under public/cv', () => {
         const pdf = join(root, 'public/cv', `paulo-cesar-${lang}.pdf`);
         expect(existsSync(pdf)).toBe(true);

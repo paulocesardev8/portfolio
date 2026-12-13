@@ -1,6 +1,17 @@
 import { locales, type Locale } from '@/i18n/config';
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://paulocesar-portfolio.vercel.app').replace(/\/$/, '');
+type SiteEnv = { NEXT_PUBLIC_SITE_URL?: string; VERCEL_PROJECT_PRODUCTION_URL?: string };
+
+/** The public origin: the explicit setting, else the production URL Vercel assigns at build, else localhost. */
+export function resolveSiteUrl(env: SiteEnv): string {
+  const raw = env.NEXT_PUBLIC_SITE_URL || (env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3000');
+  return raw.replace(/\/$/, '');
+}
+
+export const SITE_URL = resolveSiteUrl({
+  NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL,
+  VERCEL_PROJECT_PRODUCTION_URL: process.env.VERCEL_PROJECT_PRODUCTION_URL,
+});
 
 export const htmlLang: Record<Locale, string> = { en: 'en', pt: 'pt-BR', es: 'es' };
 

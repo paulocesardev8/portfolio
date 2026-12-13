@@ -10,7 +10,8 @@ export const LOCALES = ['en', 'pt', 'es'];
 
 const root = join(import.meta.dirname, '..');
 const EDGE = process.env.EDGE_PATH ?? 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
-const PORTFOLIO = 'https://paulocesar-portfolio.vercel.app';
+/** Public portfolio URL for the CV header; left out until the deploy exists. Set PORTFOLIO_URL to include it. */
+const PORTFOLIO = process.env.PORTFOLIO_URL ?? '';
 const LINKEDIN = 'https://www.linkedin.com/in/paulo-cesar-techmkt/';
 const GITHUB = 'https://github.com/paulocesardev8';
 
@@ -28,7 +29,7 @@ export function readEmail() {
   return src.match(/email: '([^']+)'/)[1];
 }
 
-export function renderCv(d, email) {
+export function renderCv(d, email, portfolio = PORTFOLIO) {
   const L = d.labels;
   const link = (href, text) => `<a href="${esc(href)}">${esc(text)}</a>`;
   const jobs = d.experience
@@ -63,7 +64,7 @@ export function renderCv(d, email) {
     <span><b>Email</b>${link(`mailto:${email}`, email)}</span>
     <span><b>LinkedIn</b>${link(LINKEDIN, bare(LINKEDIN))}</span>
     <span><b>GitHub</b>${link(GITHUB, bare(GITHUB))}</span>
-    <span><b>${esc(L.portfolio)}</b>${link(`${PORTFOLIO}/${d.lang}`, `${bare(PORTFOLIO)}/${d.lang}`)}</span>
+    ${portfolio ? `<span><b>${esc(L.portfolio)}</b>${link(`${portfolio}/${d.lang}`, `${bare(portfolio)}/${d.lang}`)}</span>` : ""}
   </p>
 </header>
 <section><h2>${esc(L.summary)}</h2><p class="summary">${esc(d.summary)}</p></section>
