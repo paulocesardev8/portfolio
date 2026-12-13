@@ -165,9 +165,19 @@ export const projects: Project[] = [
         es: 'Inicio de sesión con correo y contraseña, hash bcrypt y sesión en una cookie JWT firmada y httpOnly, verificada en el middleware.',
       },
       {
-        en: 'An AI assistant on the OpenAI API with plan-based monthly credits, and an admin panel with search, access control and an audit log.',
-        pt: 'Assistente de IA com a API da OpenAI e créditos mensais por plano, e painel admin com busca, controle de acesso e log de auditoria.',
-        es: 'Asistente de IA con la API de OpenAI y créditos mensuales por plan, y un panel de administración con búsqueda, control de acceso y registro de auditoría.',
+        en: 'An AI assistant on the OpenAI API that answers from the guides themselves, says when an answer is outside them, and counts messages per plan in a 30-day cycle that resets on its own.',
+        pt: 'Assistente de IA com a API da OpenAI que responde com base nos próprios guias, avisa quando a resposta vem de fora deles e conta as mensagens por plano, num ciclo de 30 dias que se renova sozinho.',
+        es: 'Asistente de IA con la API de OpenAI que responde a partir de las propias guías, avisa cuando la respuesta viene de fuera de ellas y cuenta los mensajes por plan, en un ciclo de 30 días que se renueva solo.',
+      },
+      {
+        en: 'A guide reader with a chapter sidebar and one-click copy for every ready-made prompt.',
+        pt: 'Leitor de guias com sumário lateral por capítulo e botão de copiar em cada prompt pronto.',
+        es: 'Lector de guías con sumario lateral por capítulo y botón de copiar en cada prompt listo.',
+      },
+      {
+        en: 'An admin panel to find members, grant or revoke each guide, change the plan, filter webhooks by status and review an audit log of every action.',
+        pt: 'Painel admin para buscar membros, liberar ou revogar cada guia, trocar o plano, filtrar webhooks por status e conferir o histórico de cada ação.',
+        es: 'Panel de administración para buscar miembros, dar o quitar cada guía, cambiar el plan, filtrar webhooks por estado y revisar el historial de cada acción.',
       },
     ],
     results: [
@@ -191,33 +201,73 @@ export const projects: Project[] = [
       {
         src: '/images/projects/guides-members-app/01.webp',
         alt: {
-          en: 'Member sign-in',
-          pt: 'Login do membro',
-          es: 'Inicio de sesión del miembro'
+          en: 'Member area: plan, AI assistant credits and the unlocked guides',
+          pt: 'Área do membro: plano, créditos do assistente de IA e guias liberados',
+          es: 'Área del miembro: plan, créditos del asistente de IA y guías desbloqueadas',
         },
         width: 1440,
-        height: 900
+        height: 900,
       },
       {
         src: '/images/projects/guides-members-app/02.webp',
         alt: {
-          en: 'First access: buyers set a password with their purchase email',
-          pt: 'Primeiro acesso: quem comprou cria a senha com o email da compra',
-          es: 'Primer acceso: quien compró crea su contraseña con el email de la compra'
+          en: 'Guide reader with chapter navigation (paid content blurred)',
+          pt: 'Leitor do guia com navegação por capítulos (conteúdo pago borrado)',
+          es: 'Lector de la guía con navegación por capítulos (contenido de pago difuminado)',
         },
         width: 1440,
-        height: 900
+        height: 900,
       },
       {
         src: '/images/projects/guides-members-app/03.webp',
         alt: {
-          en: 'Mobile sign-in',
-          pt: 'Login no celular',
-          es: 'Inicio de sesión en el móvil'
+          en: 'AI assistant that answers from the guides, metered by plan',
+          pt: 'Assistente de IA que responde com base nos guias, com limite por plano',
+          es: 'Asistente de IA que responde a partir de las guías, con límite por plan',
         },
-        width: 780,
-        height: 1688
-      }
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/images/projects/guides-members-app/04.webp',
+        alt: {
+          en: 'Admin: members with plan, unlocked guides and last login (demo emails)',
+          pt: 'Admin: membros com plano, guias liberados e último login (e-mails de demonstração)',
+          es: 'Admin: miembros con plan, guías desbloqueadas y último acceso (correos de demostración)',
+        },
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/images/projects/guides-members-app/05.webp',
+        alt: {
+          en: 'Admin: grant or revoke guides, change the plan and read the audit log',
+          pt: 'Admin: liberar ou revogar guias, trocar o plano e ver o histórico de ações',
+          es: 'Admin: dar o quitar guías, cambiar el plan y ver el historial de acciones',
+        },
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/images/projects/guides-members-app/06.webp',
+        alt: {
+          en: 'Admin: checkout webhooks with status and dedup key for each event',
+          pt: 'Admin: webhooks do checkout com status e chave de deduplicação de cada evento',
+          es: 'Admin: webhooks del checkout con estado y clave de deduplicación de cada evento',
+        },
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/images/projects/guides-members-app/07.webp',
+        alt: {
+          en: 'Member sign-in',
+          pt: 'Login do membro',
+          es: 'Inicio de sesión del miembro',
+        },
+        width: 1440,
+        height: 900,
+      },
     ],
   },
   {
