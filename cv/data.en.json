@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "role": "Front-end Developer & Growth Engineer",
+  "role": "Full-stack Developer (front-end focus) & Growth Engineer",
   "location": "Rio Claro, SP, Brazil · Remote (UTC-3)",
   "labels": {
     "summary": "Summary",
@@ -12,7 +12,7 @@
     "certifications": "Certifications",
     "portfolio": "Portfolio"
   },
-  "summary": "Front-end developer who also owns the numbers behind a page. I build web apps and landing pages with Next.js, React and TypeScript, wire server-side tracking (GA4, GTM, Meta Conversions API) and run the paid media that sends traffic to them, so I can connect code changes to business results. Background in data science and laboratory quality control; now doing a master's in AI systems. Looking for a remote front-end or growth engineering role.",
+  "summary": "Full-stack developer with a front-end focus who also owns the numbers behind a page. I build web apps and landing pages with Next.js, React and TypeScript, and the APIs, webhooks and PostgreSQL databases behind them. I also wire server-side tracking (GA4, GTM, Meta Conversions API) and run the paid media that sends traffic to them, so I can connect code changes to business results. Background in data science and laboratory quality control; now doing a master's in AI systems. Looking for a remote full-stack, front-end or growth engineering role.",
   "experience": [
     {
       "role": "Front-end Developer & Growth Engineer",
@@ -69,6 +69,11 @@
   ],
   "projects": [
     {
+      "name": "Subscription Webhooks API",
+      "url": "github.com/paulocesardev8/subscription-webhooks",
+      "desc": "Stripe webhooks to subscription access: Fastify, PostgreSQL, job queue, 80 automated tests, Docker and CI."
+    },
+    {
       "name": "Sintonia Solutions site",
       "url": "github.com/paulocesardev8/sintonia-landing",
       "desc": "Company landing page with a 3D laptop, scroll scenes and server-side tracking."
@@ -108,7 +113,7 @@
     },
     {
       "group": "Back-end & data",
-      "items": "Node.js, Supabase, PostgreSQL, tRPC, Zod, REST & webhooks, Python · pandas"
+      "items": "Node.js, Fastify, PostgreSQL, Drizzle, Supabase, tRPC, Zod, REST & webhooks, job queues, Python · pandas"
     },
     {
       "group": "Growth & analytics",
@@ -116,7 +121,7 @@
     },
     {
       "group": "AI & tools",
-      "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Git & GitHub, Vercel"
+      "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Vitest, Docker, GitHub Actions, Git & GitHub, Vercel"
     }
   ],
   "languages": [

@@ -1,6 +1,6 @@
 {
   "lang": "pt",
-  "role": "Front-end Developer & Growth Engineer",
+  "role": "Full-stack Developer (front-end focus) & Growth Engineer",
   "location": "Rio Claro, SP, Brasil · Remoto (UTC-3)",
   "labels": {
     "summary": "Resumo",
@@ -12,7 +12,7 @@
     "certifications": "Certificações",
     "portfolio": "Portfólio"
   },
-  "summary": "Desenvolvedor front-end que também cuida dos números por trás da página. Construo aplicações web e landing pages com Next.js, React e TypeScript, implemento tracking server-side (GA4, GTM, API de Conversões da Meta) e opero a mídia paga que leva tráfego a elas, ligando cada mudança de código a um resultado de negócio. Formado em Ciência de Dados, com base em controle de qualidade de laboratório; hoje cursando um master em sistemas de IA. Busco uma vaga remota de front-end ou growth engineering.",
+  "summary": "Desenvolvedor full-stack com foco em front-end, que também cuida dos números por trás da página. Construo aplicações web e landing pages com Next.js, React e TypeScript, além das APIs, webhooks e bancos PostgreSQL por trás delas. Também implemento tracking server-side (GA4, GTM, API de Conversões da Meta) e opero a mídia paga que leva tráfego a elas, ligando cada mudança de código a um resultado de negócio. Formado em Ciência de Dados, com base em controle de qualidade de laboratório; hoje cursando um master em sistemas de IA. Busco uma vaga remota de full-stack, front-end ou growth engineering.",
   "experience": [
     {
       "role": "Desenvolvedor Front-end & Growth Engineer",
@@ -69,6 +69,11 @@
   ],
   "projects": [
     {
+      "name": "Subscription Webhooks API",
+      "url": "github.com/paulocesardev8/subscription-webhooks",
+      "desc": "De webhooks do Stripe ao acesso do assinante: Fastify, PostgreSQL, fila, 80 testes automatizados, Docker e CI."
+    },
+    {
       "name": "Site da Sintonia Solutions",
       "url": "github.com/paulocesardev8/sintonia-landing",
       "desc": "Landing page da empresa com laptop 3D, cenas de scroll e tracking server-side."
@@ -108,7 +113,7 @@
     },
     {
       "group": "Back-end e dados",
-      "items": "Node.js, Supabase, PostgreSQL, tRPC, Zod, REST e webhooks, Python · pandas"
+      "items": "Node.js, Fastify, PostgreSQL, Drizzle, Supabase, tRPC, Zod, REST e webhooks, filas, Python · pandas"
     },
     {
       "group": "Growth e analytics",
@@ -116,7 +121,7 @@
     },
     {
       "group": "IA e ferramentas",
-      "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Git e GitHub, Vercel"
+      "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Vitest, Docker, GitHub Actions, Git e GitHub, Vercel"
     }
   ],
   "languages": [

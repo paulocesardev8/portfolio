@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "role": "Front-end Developer & Growth Engineer",
+  "role": "Full-stack Developer (front-end focus) & Growth Engineer",
   "location": "Rio Claro, SP, Brasil · Remoto (UTC-3)",
   "labels": {
     "summary": "Perfil",
@@ -12,7 +12,7 @@
     "certifications": "Certificaciones",
     "portfolio": "Portafolio"
   },
-  "summary": "Desarrollador front-end que también se ocupa de los números detrás de cada página. Construyo aplicaciones web y landing pages con Next.js, React y TypeScript, implemento tracking del lado del servidor (GA4, GTM, API de Conversiones de Meta) y gestiono los medios pagados que les llevan tráfico, para conectar cada cambio de código con un resultado de negocio. Titulado en Ciencia de Datos, con experiencia previa en control de calidad de laboratorio; actualmente curso un máster en sistemas de IA. Busco un puesto remoto de front-end o growth engineering.",
+  "summary": "Desarrollador full-stack con foco en front-end, que también se ocupa de los números de cada página. Construyo aplicaciones web y landing pages con Next.js, React y TypeScript, y las API, webhooks y bases PostgreSQL que las sostienen. También implemento tracking server-side (GA4, GTM, API de Conversiones de Meta) y gestiono los medios pagados que les llevan tráfico, para conectar cada cambio de código con un resultado de negocio. Titulado en Ciencia de Datos, con base en control de calidad de laboratorio; hoy curso un máster en sistemas de IA. Busco un puesto remoto de full-stack, front-end o growth engineering.",
   "experience": [
     {
       "role": "Desarrollador Front-end y Growth Engineer",
@@ -69,6 +69,11 @@
   ],
   "projects": [
     {
+      "name": "Subscription Webhooks API",
+      "url": "github.com/paulocesardev8/subscription-webhooks",
+      "desc": "De webhooks de Stripe al acceso del suscriptor: Fastify, PostgreSQL, cola, 80 pruebas automatizadas, Docker y CI."
+    },
+    {
       "name": "Sitio de Sintonia Solutions",
       "url": "github.com/paulocesardev8/sintonia-landing",
       "desc": "Landing page de la empresa con portátil 3D, escenas de scroll y tracking del lado del servidor."
@@ -108,7 +113,7 @@
     },
     {
       "group": "Back-end y datos",
-      "items": "Node.js, Supabase, PostgreSQL, tRPC, Zod, REST y webhooks, Python · pandas"
+      "items": "Node.js, Fastify, PostgreSQL, Drizzle, Supabase, tRPC, Zod, REST y webhooks, colas, Python · pandas"
     },
     {
       "group": "Growth y analítica",
@@ -116,7 +121,7 @@
     },
     {
       "group": "IA y herramientas",
-      "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Git y GitHub, Vercel"
+      "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Vitest, Docker, GitHub Actions, Git y GitHub, Vercel"
     }
   ],
   "languages": [
