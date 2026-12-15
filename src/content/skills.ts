@@ -9,7 +9,7 @@ export const skillGroups: SkillGroup[] = [
   {
     id: 'backend',
     title: { en: 'Back-end & data', pt: 'Back-end e dados', es: 'Back-end y datos' },
-    items: ['Node.js', 'Supabase', 'PostgreSQL', 'tRPC', 'Zod', 'REST & webhooks', 'Python · pandas'],
+    items: ['Node.js', 'Fastify', 'Supabase', 'PostgreSQL', 'Docker', 'tRPC', 'Zod', 'REST & webhooks', 'Python · pandas'],
   },
   {
     id: 'growth',

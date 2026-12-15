@@ -27,9 +27,9 @@ describe('content', () => {
     for (const t of all) for (const l of locales) expect(t[l]?.trim(), JSON.stringify(t)).toBeTruthy();
   });
 
-  it('has the four project slugs in order', () => {
+  it('has the five project slugs in order', () => {
     expect(projects.map((p) => p.slug)).toEqual([
-      'sintonia-landing', 'guides-members-app', 'product-review-platform', 'sg-brasil',
+      'sintonia-landing', 'guides-members-app', 'subscription-webhooks', 'product-review-platform', 'sg-brasil',
     ]);
   });
 

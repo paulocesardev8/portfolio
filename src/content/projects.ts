@@ -271,6 +271,114 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: 'subscription-webhooks',
+    exe: 'webhooks.exe',
+    repo: `${gh}subscription-webhooks`,
+    stack: ['TypeScript', 'Fastify', 'PostgreSQL', 'Drizzle', 'pg-boss', 'Stripe', 'Vitest', 'Testcontainers', 'Docker', 'GitHub Actions'],
+    featured: true,
+    title: {
+      en: 'Subscription Webhooks API: Stripe events to access',
+      pt: 'API de webhooks de assinatura: do evento do Stripe ao acesso',
+      es: 'API de webhooks de suscripción: del evento de Stripe al acceso',
+    },
+    kind: {
+      en: 'Back-end · API · queue',
+      pt: 'Back-end · API · fila',
+      es: 'Back-end · API · cola',
+    },
+    oneLiner: {
+      en: 'A back-end service that turns Stripe webhooks into the right access, even when events repeat, fail or arrive out of order.',
+      pt: 'Um serviço de back-end que transforma webhooks do Stripe no acesso certo, mesmo quando os eventos se repetem, falham ou chegam fora de ordem.',
+      es: 'Un servicio de back-end que convierte los webhooks de Stripe en el acceso correcto, incluso cuando los eventos se repiten, fallan o llegan desordenados.',
+    },
+    problem: {
+      en: 'Payment providers resend events, deliver them out of order and sometimes send two copies at once. If the handler is not ready for that, a customer can lose access they paid for or keep access after a refund. I first met this problem building my own members area, and rebuilt it here as an open service with tests for the hard cases.',
+      pt: 'Provedores de pagamento reenviam eventos, entregam fora de ordem e às vezes mandam duas cópias ao mesmo tempo. Se o sistema não estiver preparado, o cliente pode perder um acesso que pagou ou continuar com acesso depois do reembolso. Conheci esse problema construindo a minha própria área de membros e o refiz aqui como um serviço aberto, com testes para os casos difíceis.',
+      es: 'Los proveedores de pago reenvían eventos, los entregan desordenados y a veces mandan dos copias a la vez. Si el sistema no está preparado, un cliente puede perder un acceso que pagó o conservarlo después de un reembolso. Conocí este problema al construir mi propia área de miembros y lo rehíce aquí como un servicio abierto, con pruebas para los casos difíciles.',
+    },
+    solution: [
+      {
+        en: 'The endpoint verifies the Stripe signature on the raw body, stores the event once, with the Stripe event id as primary key, and puts it in a queue.',
+        pt: 'O endpoint confere a assinatura do Stripe no corpo original da requisição, grava o evento uma única vez, com o id do Stripe como chave primária, e o coloca numa fila.',
+        es: 'El endpoint verifica la firma de Stripe sobre el cuerpo original, guarda el evento una sola vez, con el id de Stripe como clave primaria, y lo pone en una cola.',
+      },
+      {
+        en: 'A separate worker locks the event and applies it in one transaction, together with its audit entry.',
+        pt: 'Um worker separado trava o evento e o aplica numa única transação, junto com o registro de auditoria.',
+        es: 'Un worker aparte bloquea el evento y lo aplica en una sola transacción, junto con su registro de auditoría.',
+      },
+      {
+        en: 'Failures retry with exponential backoff. After 5 failed retries the event is marked dead, and an admin endpoint can replay it.',
+        pt: 'Falhas são tentadas de novo com espera crescente. Depois de 5 retentativas sem sucesso, o evento é marcado como morto, e um endpoint de admin pode reprocessá-lo.',
+        es: 'Los fallos se reintentan con espera exponencial. Tras 5 reintentos fallidos, el evento se marca como muerto y un endpoint de administración puede reprocesarlo.',
+      },
+      {
+        en: 'Full refunds and disputes revoke access even if the subscription stays active in Stripe. Only a won dispute restores it.',
+        pt: 'Reembolso total e contestação tiram o acesso mesmo que a assinatura continue ativa no Stripe. Só uma contestação ganha devolve o acesso.',
+        es: 'Los reembolsos totales y las disputas quitan el acceso aunque la suscripción siga activa en Stripe. Solo una disputa ganada lo devuelve.',
+      },
+    ],
+    results: [
+      {
+        en: '80 automated tests against a real PostgreSQL, including two workers racing for the same event.',
+        pt: '80 testes automatizados num PostgreSQL real, incluindo dois workers disputando o mesmo evento.',
+        es: '80 pruebas automatizadas sobre un PostgreSQL real, incluidos dos workers compitiendo por el mismo evento.',
+      },
+      {
+        en: 'API, worker and database start with one Docker Compose command, and CI checks every pull request.',
+        pt: 'API, worker e banco sobem com um único comando do Docker Compose, e o CI confere cada pull request.',
+        es: 'API, worker y base de datos arrancan con un solo comando de Docker Compose, y el CI revisa cada pull request.',
+      },
+      {
+        en: 'The README explains each decision and its trade-off, and names the limits that remain.',
+        pt: 'O README explica cada decisão e o que ela custa, e mostra os limites que ainda existem.',
+        es: 'El README explica cada decisión y lo que cuesta, y señala los límites que quedan.',
+      },
+    ],
+    shots: [
+      {
+        src: '/images/projects/subscription-webhooks/01.webp',
+        alt: {
+          en: 'Architecture: Stripe, API, queue, worker and the database tables',
+          pt: 'Arquitetura: Stripe, API, fila, worker e as tabelas do banco',
+          es: 'Arquitectura: Stripe, API, cola, worker y las tablas de la base de datos',
+        },
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/images/projects/subscription-webhooks/02.webp',
+        alt: {
+          en: 'Local run: a duplicate event, a rejected signature, a stale event and a dead one',
+          pt: 'Execução local: um evento duplicado, uma assinatura recusada, um evento antigo e um morto',
+          es: 'Ejecución local: un evento duplicado, una firma rechazada, un evento antiguo y uno muerto',
+        },
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/images/projects/subscription-webhooks/03.webp',
+        alt: {
+          en: 'Excerpt of the test suite: concurrency, worker and webhook tests',
+          pt: 'Trecho dos testes: concorrência, worker e webhook',
+          es: 'Extracto de las pruebas: concurrencia, worker y webhook',
+        },
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/images/projects/subscription-webhooks/04.webp',
+        alt: {
+          en: 'OpenAPI docs with the webhook, customer access and admin endpoints',
+          pt: 'Documentação OpenAPI com os endpoints de webhook, acesso do cliente e admin',
+          es: 'Documentación OpenAPI con los endpoints de webhook, acceso del cliente y administración',
+        },
+        width: 1440,
+        height: 900,
+      },
+    ],
+  },
+  {
     slug: 'product-review-platform',
     exe: 'reviews.exe',
     repo: `${gh}modulo-engajamento-sistema-avaliacao-produto`,
