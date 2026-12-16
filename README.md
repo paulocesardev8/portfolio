@@ -1,6 +1,6 @@
 # Paulo Cesar · Portfolio
 
-Personal site of **Paulo Cesar**, Full-stack Developer (front-end focus) & Growth Engineer based in Brazil (UTC-3), open to remote work.
+Personal site of **Paulo Cesar**, Growth Marketing & Tracking Specialist based in Brazil (UTC-3), open to remote work.
 
 **Live:** https://portfolio-paulo-nine.vercel.app · available in [English](https://portfolio-paulo-nine.vercel.app/en), [Português](https://portfolio-paulo-nine.vercel.app/pt) and [Español](https://portfolio-paulo-nine.vercel.app/es)
 

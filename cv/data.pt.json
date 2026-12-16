@@ -1,6 +1,6 @@
 {
   "lang": "pt",
-  "role": "Full-stack Developer (front-end focus) & Growth Engineer",
+  "role": "Especialista em Growth Marketing & Tracking",
   "location": "Rio Claro, SP, Brasil · Remoto (UTC-3)",
   "labels": {
     "summary": "Resumo",
@@ -12,18 +12,18 @@
     "certifications": "Certificações",
     "portfolio": "Portfólio"
   },
-  "summary": "Desenvolvedor full-stack com foco em front-end, que também cuida dos números por trás da página. Construo aplicações web e landing pages com Next.js, React e TypeScript, além das APIs, webhooks e bancos PostgreSQL por trás delas. Também implemento tracking server-side (GA4, GTM, API de Conversões da Meta) e opero a mídia paga que leva tráfego a elas, ligando cada mudança de código a um resultado de negócio. Formado em Ciência de Dados, com base em controle de qualidade de laboratório; hoje cursando um master em sistemas de IA. Busco uma vaga remota de full-stack, front-end ou growth engineering.",
+  "summary": "Profissional de growth marketing e tracking, com oito anos de marketing digital. Planejo e opero mídia paga na Meta e no Google, configuro tracking com GA4, Google Tag Manager e API de Conversões da Meta, e construo as landing pages e os produtos por trás das campanhas em Next.js com agentes de IA (Claude Code), sendo responsável pelo escopo, pelos testes e pelos resultados. Formado em Ciência de Dados, cursando pós-graduação em sistemas de IA. Busco uma vaga remota de growth, tracking ou analytics de marketing.",
   "experience": [
     {
-      "role": "Desenvolvedor Front-end & Growth Engineer",
+      "role": "Fundador · Growth & Tracking",
       "org": "Sintonia Solutions",
       "period": "2023 – atual",
       "place": "Remoto · empresa própria",
       "bullets": [
-        "Desenvolvo aplicações web, páginas de venda e landing pages com Next.js (App Router), React e TypeScript, com foco em performance, SEO técnico e conversão.",
-        "Implemento GA4, Google Tag Manager, Meta Pixel e API de Conversões via código; o Advanced Matching no evento de Lead levou o Event Match Quality de cerca de 6 para cerca de 9.",
-        "Reduzi em 90% o vídeo do hero do site da empresa (16 MB → 1,6 MB) e carrego o Three.js só sob demanda para proteger os Core Web Vitals.",
-        "Construí uma área de membros para guias pagos: webhook de pagamento idempotente, ciclo de assinatura, assistente de IA com créditos por plano e painel admin com auditoria.",
+        "Construí landing pages, uma área de membros e tracking server-side com agentes de IA (Claude Code), sendo responsável pelo escopo, pelos testes e pelo resultado de negócio.",
+        "Acompanho campanhas com GA4 e Google Tag Manager; implementei o Meta Pixel e a API de Conversões, e o Advanced Matching no evento de Lead levou o Event Match Quality de cerca de 6 para cerca de 9.",
+        "Reduzi em 90% o vídeo do hero do site da empresa (16 MB → 1,6 MB) e passei a carregar a cena 3D só sob demanda para proteger os Core Web Vitals.",
+        "Lancei uma área de membros para guias pagos: o pagamento libera o conteúdo sozinho, um assistente de IA funciona com créditos por plano e um painel admin registra cada ação.",
         "Opero a mídia paga de clientes de ponta a ponta, da landing page à conta de anúncios; uma loja de pisos foi de 61 para cerca de 135 vendas por mês."
       ]
     },
@@ -96,7 +96,7 @@
   ],
   "education": [
     {
-      "degree": "Master em Desenvolvimento e Gestão de Sistemas de IA",
+      "degree": "Pós-graduação lato sensu (Master) em Desenvolvimento e Gestão de Sistemas de IA",
       "org": "ESIC Business & Marketing School · CODERS",
       "period": "dez 2026 – em andamento"
     },
@@ -108,20 +108,20 @@
   ],
   "skills": [
     {
-      "group": "Front-end",
-      "items": "Next.js, React, TypeScript, JavaScript, HTML e CSS, Tailwind CSS, Three.js, performance web, acessibilidade"
-    },
-    {
-      "group": "Back-end e dados",
-      "items": "Node.js, Fastify, PostgreSQL, Drizzle, Supabase, tRPC, Zod, REST e webhooks, filas, Python · pandas"
-    },
-    {
       "group": "Growth e analytics",
-      "items": "GA4, Google Tag Manager, API de Conversões da Meta, Meta Ads, Google Ads, SEO técnico, UTMs e atribuição"
+      "items": "Meta Ads, Google Ads, GA4, Google Tag Manager, Meta Pixel e API de Conversões, UTMs e atribuição, CRO, SEO técnico"
+    },
+    {
+      "group": "Web (feita com agentes de IA)",
+      "items": "Next.js, React, TypeScript, Tailwind CSS, Supabase, webhooks, Vercel, Core Web Vitals"
+    },
+    {
+      "group": "Dados",
+      "items": "Python · pandas, estatística, modelagem de dados, dashboards e relatórios"
     },
     {
       "group": "IA e ferramentas",
-      "items": "OpenAI API, Mastra, n8n, Claude Code, Playwright, Vitest, Docker, GitHub Actions, Git e GitHub, Vercel"
+      "items": "Claude Code, OpenAI API, n8n, criação de prompts e avaliação de LLMs, Git e GitHub"
     }
   ],
   "languages": [

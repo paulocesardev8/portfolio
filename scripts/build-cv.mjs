@@ -1,7 +1,7 @@
 // Builds public/cv/paulo-cesar-{en,pt,es}.pdf from cv/cv.html + cv/data.{lang}.json
 // using Microsoft Edge headless. Run: npm run cv
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -82,6 +82,22 @@ export function renderCv(d, email, portfolio = PORTFOLIO) {
     .replace('{{body}}', () => body);
 }
 
+/** Edge can hand off to an updater and return before the PDF is on disk: wait until the file exists and its size settles. */
+function waitForFile(file, timeoutMs = 30000) {
+  const pause = (ms) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+  const end = Date.now() + timeoutMs;
+  let last = -1;
+  while (Date.now() < end) {
+    if (existsSync(file)) {
+      const size = statSync(file).size;
+      if (size > 0 && size === last) return true;
+      last = size;
+    }
+    pause(250);
+  }
+  return false;
+}
+
 function build() {
   if (!existsSync(EDGE)) throw new Error(`Edge not found at ${EDGE} (set EDGE_PATH)`);
   const email = readEmail();
@@ -93,6 +109,7 @@ function build() {
       const html = join(tmp, `cv.${lang}.html`);
       writeFileSync(html, renderCv(loadData(lang), email));
       const out = join(outDir, `paulo-cesar-${lang}.pdf`);
+      rmSync(out, { force: true });
       execFileSync(EDGE, [
         '--headless',
         '--disable-gpu',
@@ -102,11 +119,15 @@ function build() {
         `--print-to-pdf=${out}`,
         pathToFileURL(html).href,
       ], { stdio: 'ignore' });
-      if (!existsSync(out)) throw new Error(`Edge did not write ${out}`);
+      if (!waitForFile(out)) throw new Error(`Edge did not write ${out}`);
       console.log(`wrote public/cv/paulo-cesar-${lang}.pdf`);
     }
   } finally {
-    rmSync(tmp, { recursive: true, force: true });
+    try {
+      rmSync(tmp, { recursive: true, force: true, maxRetries: 10, retryDelay: 300 });
+    } catch {
+      // Edge may still hold its profile lock; the OS temp cleaner removes the folder later.
+    }
   }
 }
 

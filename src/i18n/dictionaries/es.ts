@@ -2,9 +2,9 @@ import type { Dictionary } from './en';
 
 const es: Dictionary = {
   meta: {
-    title: 'Paulo Cesar — Desarrollador Full-stack y Growth Engineer',
+    title: 'Paulo Cesar — Especialista en Growth Marketing y Tracking',
     description:
-      'Desarrollador full-stack (foco en front-end) y growth engineer en Brasil (UTC-3). Next.js, TypeScript, rendimiento web y tracking del lado del servidor. Disponible para puestos remotos.',
+      'Especialista en growth marketing y tracking en Brasil (UTC-3). GA4, Google Tag Manager, API de Conversiones de Meta y landing pages en Next.js hechas con agentes de IA. Disponible para puestos remotos.',
     projectSuffix: 'Caso de estudio de Paulo Cesar',
   },
   nav: {
@@ -36,11 +36,11 @@ const es: Dictionary = {
     skip: 'haz clic o pulsa cualquier tecla para saltar',
   },
   hero: {
-    introLeft: 'Full-stack · Next.js · Tracking del lado del servidor',
+    introLeft: 'Growth · Tracking del lado del servidor · Next.js',
     introLive: 'Disponible en remoto · UTC-3',
     line1: 'Paulo Cesar.',
     line2: 'Web rápida, <em>medible.</em>',
-    lead: 'Desarrollador Full-stack y Growth Engineer.',
+    lead: 'Especialista en Growth Marketing y Tracking.',
     body: 'Construyo productos rápidos con Next.js y TypeScript, y el tracking que demuestra que funcionan: rendimiento, conversión y datos limpios en el mismo pull request.',
     ctaEmail: 'Escríbeme',
     ctaLinkedIn: 'Perfil de LinkedIn',
@@ -58,14 +58,14 @@ const es: Dictionary = {
       {
         tag: 'la versión corta',
         title: 'Construyo productos web <em>rápidos y medibles.</em>',
-        body: 'Desarrollador full-stack con foco en front-end y experiencia en growth. Entrego productos con <strong>Next.js y TypeScript</strong> y me aseguro de que cada visita, lead y venta quede registrada correctamente.',
+        body: 'Profesional de growth marketing y fundador. Pongo en marcha landing pages y productos en <strong>Next.js</strong> con agentes de IA, y me aseguro de que cada visita, lead y venta quede registrada correctamente.',
         extra: 'Ocho años en marketing digital me enseñaron cuánto le cuesta a una empresa una página lenta o un píxel roto.',
         quote: 'Que sea bonito no basta. Tiene que cargar rápido y tiene que medir.',
       },
       {
         tag: 'ingeniería + growth',
         title: 'Código, datos y <em>conversión.</em>',
-        body: 'Combino <strong>desarrollo front-end</strong>, <strong>tracking del lado del servidor</strong> y una <strong>formación en ciencia de datos</strong> en un mismo flujo de trabajo.',
+        body: 'Combino <strong>medios pagados</strong>, <strong>tracking del lado del servidor</strong> y una <strong>formación en ciencia de datos</strong> en un mismo flujo de trabajo.',
         extra: 'Leo la subasta de anuncios y el código con los mismos ojos, y decido mirando todo el embudo, no solo un panel.',
         quote: 'El problema rara vez es el botón. Casi siempre son los datos.',
       },
@@ -107,7 +107,7 @@ const es: Dictionary = {
     cmd: 'more PAULO.md',
     title: 'Del laboratorio <em>al navegador.</em>',
     photoAlt: 'Retrato de Paulo Cesar en un estudio, con gafas y camiseta negra',
-    h3: 'Paulo Cesar — desarrollador full-stack, growth engineer, graduado en ciencia de datos y estudiante de posgrado en sistemas de IA.',
+    h3: 'Paulo Cesar — profesional de growth marketing, especialista en tracking, graduado en ciencia de datos y estudiante de posgrado en sistemas de IA.',
     p1: 'Ocho años en marketing digital, gestionando medios pagados para concesionarios de autos, fabricantes de porcelanato, infoproductos, clínicas y e-commerce.',
     p2: 'Construyo la landing page, instalo el tracking del lado del servidor, ajusto el embudo técnico y leo los datos. <strong>Una persona y un mismo razonamiento, del primer commit al informe de conversión.</strong> Vivo en Brasil y trabajo en remoto.',
     current: 'actual',
@@ -133,11 +133,11 @@ const es: Dictionary = {
     helpIntro: 'Comandos disponibles:',
     unknown: 'comando no encontrado:',
     answers: {
-      whoami: 'Paulo Cesar. Desarrollador full-stack (foco en front-end) y growth engineer de Brasil. Construyo productos con Next.js y TypeScript, y el tracking que demuestra que funcionan.',
+      whoami: 'Paulo Cesar. Especialista en growth marketing y tracking, de Brasil. Construyo landing pages y productos en Next.js con agentes de IA, y el tracking que demuestra que funcionan.',
       timezone: 'Brasil, UTC-3. Mi jornada coincide por completo con el horario de la costa este de EE. UU. y con la tarde europea.',
       languages: 'Portugués: nativo. Inglés: intermedio. Español: intermedio.',
       availability: 'Disponible para puestos remotos en todo el mundo. Puedo empezar entrevistas ya.',
-      stack: 'Next.js, React, TypeScript, Supabase (PostgreSQL), tRPC, Zod, Node.js, n8n, OpenAI y la API de Conversiones de Meta.',
+      stack: 'GA4, Google Tag Manager, Meta Pixel y API de Conversiones, Meta Ads y Google Ads. Para construir: Next.js, Supabase, n8n y Claude Code.',
       contact: 'Lo más rápido es el correo: {email}. LinkedIn y GitHub están en la sección de contacto, más abajo.',
     },
     chips: {
@@ -171,8 +171,8 @@ const es: Dictionary = {
     tag: 'contacto',
     title: '¿Contratas para un equipo remoto? <em>Hablemos.</em>',
     sub: 'El correo es la forma más rápida de contactarme. Mi CV está en español, inglés y portugués.',
-    marquee: ['disponible en remoto', 'desarrollo full-stack', 'ingeniería de growth', 'Brasil · UTC-3'],
-    badge: 'DISPONIBLE PARA TRABAJO REMOTO  •  FULL-STACK Y GROWTH  •  ',
+    marquee: ['disponible en remoto', 'tracking del lado del servidor', 'marketing de growth', 'Brasil · UTC-3'],
+    badge: 'DISPONIBLE PARA TRABAJO REMOTO  •  GROWTH Y TRACKING  •  ',
     lampOn: 'Encender la lámpara',
     lampOff: 'Apagar la lámpara',
     cv: 'Descargar CV',

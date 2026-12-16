@@ -18,7 +18,7 @@ const ALLOW_SAME = new Set([
   'whoami', 'timezone', 'languages', 'availability', 'stack', 'contact', 'help', 'clear',
   'PT', 'EN', 'ES', 'POWER', 'Paulo Cesar.', 'lado B',
   // tech terms used as-is in Portuguese
-  'CH1 · WEB VITALS', '$ npm run build', 'performance', 'front-end', 'growth engineering',
+  'CH1 · WEB VITALS', '$ npm run build', 'performance', 'front-end', 'growth engineering', 'growth marketing',
   // words spelled the same in Portuguese and Spanish
   'Habilidades', 'Idioma', 'Idiomas', 'MONITOR DE LCP', 'BRASIL · REMOTO', 'Código', 'Ver código',
   'Automatizado', 'n8n · IA', 'Documentado', 'CLIENTES', 'CLIENTE', 'Brasil · UTC-3',

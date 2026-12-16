@@ -12,9 +12,9 @@ export const journey: JourneyItem[] = [
       es: 'Estudiante de posgrado en Sistemas de IA · ESIC',
     },
     body: {
-      en: 'Master in Development and Management of AI Systems at ESIC Business & Marketing School, in partnership with CODERS. The first project was a real case: deciding when a problem needs rules, machine learning or an LLM.',
-      pt: 'Master em Desenvolvimento e Gestão de Sistemas de IA pela ESIC Business & Marketing School, em parceria com a CODERS. O primeiro projeto já foi um caso real: decidir quando um problema pede regras, machine learning ou um LLM.',
-      es: 'Máster en Desarrollo y Gestión de Sistemas de IA en ESIC Business & Marketing School, en colaboración con CODERS. El primer proyecto ya fue un caso real: decidir cuándo un problema necesita reglas, machine learning o un LLM.',
+      en: 'Postgraduate specialization (lato sensu) in Development and Management of AI Systems at ESIC Business & Marketing School, in partnership with CODERS. The first project was a real case: deciding when a problem needs rules, machine learning or an LLM.',
+      pt: 'Pós-graduação lato sensu (Master) em Desenvolvimento e Gestão de Sistemas de IA pela ESIC Business & Marketing School, em parceria com a CODERS. O primeiro projeto já foi um caso real: decidir quando um problema pede regras, machine learning ou um LLM.',
+      es: 'Posgrado (especialización lato sensu) en Desarrollo y Gestión de Sistemas de IA en ESIC Business & Marketing School, en colaboración con CODERS. El primer proyecto ya fue un caso real: decidir cuándo un problema necesita reglas, machine learning o un LLM.',
     },
     tags: [
       { en: 'AI use cases', pt: 'Casos de uso de IA', es: 'Casos de uso de IA' },
@@ -51,14 +51,14 @@ export const journey: JourneyItem[] = [
     current: true,
     period: { en: '2023 → present', pt: '2023 → atual', es: '2023 → actualidad' },
     title: {
-      en: 'Front-end Developer & Growth Engineer · Sintonia Solutions',
-      pt: 'Desenvolvedor Front-end & Growth Engineer · Sintonia Solutions',
-      es: 'Desarrollador Front-end y Growth Engineer · Sintonia Solutions',
+      en: 'Founder · Growth & Tracking · Sintonia Solutions',
+      pt: 'Fundador · Growth & Tracking · Sintonia Solutions',
+      es: 'Fundador · Growth y Tracking · Sintonia Solutions',
     },
     body: {
-      en: 'My own company, working remotely. Landing pages, members areas and server-side tracking for clients, plus paid media from the landing page to the ad account.',
-      pt: 'Minha própria empresa, trabalhando remoto. Landing pages, áreas de membros e tracking server-side para clientes, além da mídia paga, da landing page à conta de anúncios.',
-      es: 'Mi propia empresa, en remoto. Landing pages, áreas de miembros y tracking del lado del servidor para clientes, además de medios pagados, de la landing page a la cuenta publicitaria.',
+      en: 'My own company, working remotely. Landing pages, members areas and server-side tracking for clients, built with AI coding agents, plus paid media from the landing page to the ad account.',
+      pt: 'Minha própria empresa, trabalhando remoto. Landing pages, áreas de membros e tracking server-side para clientes, feitos com agentes de IA, além da mídia paga, da landing page à conta de anúncios.',
+      es: 'Mi propia empresa, en remoto. Landing pages, áreas de miembros y tracking del lado del servidor para clientes, hechos con agentes de IA, además de medios pagados, de la landing page a la cuenta publicitaria.',
     },
     tags: [
       { en: 'Next.js', pt: 'Next.js', es: 'Next.js' },

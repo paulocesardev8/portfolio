@@ -1,9 +1,9 @@
 // Strings may contain <strong>, <em>, <code> and <br>: they are trusted and rendered as HTML.
 const en = {
   meta: {
-    title: 'Paulo Cesar — Full-stack Developer & Growth Engineer',
+    title: 'Paulo Cesar — Growth Marketing & Tracking Specialist',
     description:
-      'Full-stack developer (front-end focus) and growth engineer based in Brazil (UTC-3). Next.js, TypeScript, web performance and server-side tracking. Open to remote roles.',
+      'Growth marketing and tracking specialist based in Brazil (UTC-3). GA4, Google Tag Manager, Meta Conversions API and Next.js landing pages built with AI coding agents. Open to remote roles.',
     projectSuffix: 'Case study by Paulo Cesar',
   },
   nav: {
@@ -35,11 +35,11 @@ const en = {
     skip: 'click or press any key to skip',
   },
   hero: {
-    introLeft: 'Full-stack · Next.js · Server-side tracking',
+    introLeft: 'Growth · Server-side tracking · Next.js',
     introLive: 'Open to remote · UTC-3',
     line1: 'Paulo Cesar.',
     line2: 'Fast web, <em>measured.</em>',
-    lead: 'Full-stack Developer &amp; Growth Engineer.',
+    lead: 'Growth Marketing &amp; Tracking Specialist.',
     body: 'I build fast Next.js and TypeScript products and the tracking that proves they work: performance, conversion and clean data in the same pull request.',
     ctaEmail: 'Email me',
     ctaLinkedIn: 'LinkedIn',
@@ -57,14 +57,14 @@ const en = {
       {
         tag: 'the short version',
         title: 'I build web products that are <em>fast and measured.</em>',
-        body: 'Full-stack developer with a front-end focus and a growth background. I ship <strong>Next.js and TypeScript</strong> products and make sure every visit, lead and sale is tracked correctly.',
+        body: 'Growth marketer and founder. I ship <strong>Next.js</strong> landing pages and products with AI coding agents, and make sure every visit, lead and sale is tracked correctly.',
         extra: 'Eight years in digital marketing taught me what a slow page or a broken pixel costs a business.',
         quote: 'Pretty is not enough. It has to load fast, and it has to report.',
       },
       {
         tag: 'engineering + growth',
         title: 'Code, data and <em>conversion.</em>',
-        body: 'I combine <strong>front-end development</strong>, <strong>server-side tracking</strong> and a <strong>data science degree</strong> in one workflow.',
+        body: 'I combine <strong>paid media</strong>, <strong>server-side tracking</strong> and a <strong>data science degree</strong> in one workflow.',
         extra: 'I read the ad auction and the codebase with the same eyes, and decide by looking at the whole funnel, not only at a dashboard.',
         quote: 'The bug is rarely the button. It is usually the data.',
       },
@@ -106,7 +106,7 @@ const en = {
     cmd: 'cat PAULO.md',
     title: 'From the lab bench <em>to the browser.</em>',
     photoAlt: 'Portrait of Paulo Cesar in a studio, wearing glasses and a black T-shirt',
-    h3: 'Paulo Cesar — full-stack developer, growth engineer, data science graduate and postgraduate student in AI systems.',
+    h3: 'Paulo Cesar — growth marketer, tracking specialist, data science graduate and postgraduate student in AI systems.',
     p1: 'Eight years in digital marketing, running paid media for car dealerships, porcelain tile makers, info products, clinics and e-commerce.',
     p2: 'I build the landing page, install server-side tracking, tune the technical funnel and read the data. <strong>One person and one line of reasoning, from the first commit to the conversion report.</strong> Based in Brazil, working remotely.',
     current: 'current',
@@ -132,11 +132,11 @@ const en = {
     helpIntro: 'Available commands:',
     unknown: 'command not found:',
     answers: {
-      whoami: 'Paulo Cesar. Full-stack developer (front-end focus) and growth engineer from Brazil. I build Next.js and TypeScript products, and the tracking that proves they work.',
+      whoami: 'Paulo Cesar. Growth marketing and tracking specialist from Brazil. I build landing pages and products in Next.js with AI coding agents, and the tracking that proves they work.',
       timezone: 'Brazil, UTC-3. My working day overlaps fully with US East Coast hours and with the European afternoon.',
       languages: 'Portuguese: native. English: intermediate. Spanish: intermediate.',
       availability: 'Open to remote roles worldwide. Available to start interviews now.',
-      stack: 'Next.js, React, TypeScript, Supabase (PostgreSQL), tRPC, Zod, Node.js, n8n, OpenAI and the Meta Conversions API.',
+      stack: 'GA4, Google Tag Manager, Meta Pixel and Conversions API, Meta Ads and Google Ads. For building: Next.js, Supabase, n8n and Claude Code.',
       contact: 'Email is the fastest way: {email}. LinkedIn and GitHub are in the contact section below.',
     },
     chips: {
@@ -170,8 +170,8 @@ const en = {
     tag: 'contact',
     title: 'Hiring for a remote team? <em>Let’s talk.</em>',
     sub: 'Email is the fastest way to reach me. My CV is available in English, Portuguese and Spanish.',
-    marquee: ['open to remote roles', 'full-stack development', 'growth engineering', 'Brazil · UTC-3'],
-    badge: 'OPEN TO REMOTE WORK  •  FULL-STACK & GROWTH  •  ',
+    marquee: ['open to remote roles', 'server-side tracking', 'growth marketing', 'Brazil · UTC-3'],
+    badge: 'OPEN TO REMOTE WORK  •  GROWTH & TRACKING  •  ',
     lampOn: 'Turn the lamp on',
     lampOff: 'Turn the lamp off',
     cv: 'Download CV',

@@ -21,7 +21,8 @@ describe('CV', () => {
 
       it('has the title, location and contact links, and no phone', () => {
         expect(data.lang).toBe(lang);
-        expect(html).toContain('Full-stack Developer (front-end focus) &amp; Growth Engineer');
+        expect(html).toContain(data.role.replaceAll('&', '&amp;'));
+        expect(data.role).toMatch(/Growth Marketing/);
         expect(html).toContain('github.com/paulocesardev8/subscription-webhooks');
         expect(html).toContain('Rio Claro, SP');
         expect(html).toContain(email);
