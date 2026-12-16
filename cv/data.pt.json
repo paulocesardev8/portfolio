@@ -21,7 +21,7 @@
       "place": "Remoto · empresa própria",
       "bullets": [
         "Desenvolvo aplicações web, páginas de venda e landing pages com Next.js (App Router), React e TypeScript, com foco em performance, SEO técnico e conversão.",
-        "Implemento GA4, Google Tag Manager, Meta Pixel e API de Conversões via código; os eventos pelo servidor levaram o Event Match Quality de cerca de 6 para cerca de 9.",
+        "Implemento GA4, Google Tag Manager, Meta Pixel e API de Conversões via código; o Advanced Matching no evento de Lead levou o Event Match Quality de cerca de 6 para cerca de 9.",
         "Reduzi em 90% o vídeo do hero do site da empresa (16 MB → 1,6 MB) e carrego o Three.js só sob demanda para proteger os Core Web Vitals.",
         "Construí uma área de membros para guias pagos: webhook de pagamento idempotente, ciclo de assinatura, assistente de IA com créditos por plano e painel admin com auditoria.",
         "Opero a mídia paga de clientes de ponta a ponta, da landing page à conta de anúncios; uma loja de pisos foi de 61 para cerca de 135 vendas por mês."

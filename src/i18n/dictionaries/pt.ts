@@ -2,9 +2,9 @@ import type { Dictionary } from './en';
 
 const pt: Dictionary = {
   meta: {
-    title: 'Paulo Cesar — Desenvolvedor Front-end & Growth Engineer',
+    title: 'Paulo Cesar — Desenvolvedor Full-stack & Growth Engineer',
     description:
-      'Desenvolvedor front-end e growth engineer no Brasil (UTC-3). Next.js, TypeScript, performance web e tracking server-side. Aberto a vagas remotas.',
+      'Desenvolvedor full-stack (foco em front-end) e growth engineer no Brasil (UTC-3). Next.js, TypeScript, performance web e tracking server-side. Aberto a vagas remotas.',
     projectSuffix: 'Estudo de caso de Paulo Cesar',
   },
   nav: {
@@ -36,11 +36,11 @@ const pt: Dictionary = {
     skip: 'clique ou aperte qualquer tecla pra pular',
   },
   hero: {
-    introLeft: 'Front-end · Next.js · Tracking server-side',
+    introLeft: 'Full-stack · Next.js · Tracking server-side',
     introLive: 'Aberto a remoto · UTC-3',
     line1: 'Paulo Cesar.',
     line2: 'Web rápida, <em>medida.</em>',
-    lead: 'Desenvolvedor Front-end &amp; Growth Engineer.',
+    lead: 'Desenvolvedor Full-stack &amp; Growth Engineer.',
     body: 'Construo produtos rápidos em Next.js e TypeScript e o tracking que prova que eles funcionam: performance, conversão e dado limpo no mesmo pull request.',
     ctaEmail: 'Mandar e-mail',
     ctaLinkedIn: 'Perfil no LinkedIn',
@@ -58,7 +58,7 @@ const pt: Dictionary = {
       {
         tag: 'a versão curta',
         title: 'Construo produtos web <em>rápidos e medidos.</em>',
-        body: 'Desenvolvedor front-end com bagagem de growth. Entrego interfaces em <strong>Next.js e TypeScript</strong> e garanto que cada visita, lead e venda seja registrada do jeito certo.',
+        body: 'Desenvolvedor full-stack com foco em front-end e bagagem de growth. Entrego produtos em <strong>Next.js e TypeScript</strong> e garanto que cada visita, lead e venda seja registrada do jeito certo.',
         extra: 'Oito anos no marketing digital me ensinaram quanto custa pra uma empresa uma página lenta ou um pixel quebrado.',
         quote: 'Bonito não basta. Tem que carregar rápido e tem que medir.',
       },
@@ -107,7 +107,7 @@ const pt: Dictionary = {
     cmd: 'type PAULO.md',
     title: 'Da bancada do laboratório <em>pro navegador.</em>',
     photoAlt: 'Retrato de Paulo Cesar em estúdio, de óculos e camiseta preta',
-    h3: 'Paulo Cesar — desenvolvedor front-end, growth engineer, formado em ciência de dados e pós-graduando em sistemas de IA.',
+    h3: 'Paulo Cesar — desenvolvedor full-stack, growth engineer, formado em ciência de dados e pós-graduando em sistemas de IA.',
     p1: 'Oito anos no marketing digital, operando mídia paga para concessionárias, fábricas de porcelanato, infoprodutos, clínicas e e-commerce.',
     p2: 'Monto a landing page, instalo o tracking server-side, ajusto o funil técnico e leio os dados. <strong>Uma pessoa e um raciocínio só, do primeiro commit ao relatório de conversão.</strong> Moro no Brasil e trabalho remoto.',
     current: 'atual',
@@ -133,7 +133,7 @@ const pt: Dictionary = {
     helpIntro: 'Comandos disponíveis:',
     unknown: 'comando não encontrado:',
     answers: {
-      whoami: 'Paulo Cesar. Desenvolvedor front-end e growth engineer, do Brasil. Construo produtos em Next.js e TypeScript, e o tracking que prova que eles funcionam.',
+      whoami: 'Paulo Cesar. Desenvolvedor full-stack (foco em front-end) e growth engineer, do Brasil. Construo produtos em Next.js e TypeScript, e o tracking que prova que eles funcionam.',
       timezone: 'Brasil, UTC-3. Meu dia de trabalho cobre todo o horário da costa leste dos EUA e a tarde europeia.',
       languages: 'Português: nativo. Inglês: intermediário. Espanhol: intermediário.',
       availability: 'Aberto a vagas remotas no mundo todo. Disponível pra entrevistas agora.',
@@ -171,8 +171,8 @@ const pt: Dictionary = {
     tag: 'contato',
     title: 'Contratando pra um time remoto? <em>Vamos conversar.</em>',
     sub: 'E-mail é o jeito mais rápido de falar comigo. O currículo está em português, inglês e espanhol.',
-    marquee: ['aberto a vagas remotas', 'front-end', 'growth engineering', 'Brasil · UTC-3'],
-    badge: 'ABERTO A TRABALHO REMOTO  •  FRONT-END & GROWTH  •  ',
+    marquee: ['aberto a vagas remotas', 'desenvolvimento full-stack', 'growth engineering', 'Brasil · UTC-3'],
+    badge: 'ABERTO A TRABALHO REMOTO  •  FULL-STACK & GROWTH  •  ',
     lampOn: 'Acender a lâmpada',
     lampOff: 'Apagar a lâmpada',
     cv: 'Baixar currículo',

@@ -21,7 +21,7 @@
       "place": "Remote · own company",
       "bullets": [
         "Build web apps, sales pages and landing pages with Next.js (App Router), React and TypeScript, focused on performance, technical SEO and conversion.",
-        "Implement GA4, Google Tag Manager, Meta Pixel and the Conversions API in code; server-side events raised Event Match Quality from about 6 to about 9.",
+        "Implement GA4, Google Tag Manager, Meta Pixel and the Conversions API in code; Advanced Matching on the Lead event raised Event Match Quality from about 6 to about 9.",
         "Cut the company site's hero video by 90% (16 MB → 1.6 MB) and load Three.js only on demand to protect Core Web Vitals.",
         "Built a members area for paid guides: idempotent payment webhook, subscription lifecycle, AI assistant with plan-based credits and an admin panel with an audit log.",
         "Run client paid media end to end, from landing page to ad account; one flooring retailer went from 61 to about 135 sales a month."

@@ -2,7 +2,7 @@
 export const CODE_LINES: [string, string][][] = [
   [['// paulo.ts', 'c']],
   [['const', 'k'], [' paulo = {', '']],
-  [['  role: ', ''], ['"Front-end & Growth"', 's'], [',', '']],
+  [['  role: ', ''], ['"Full-stack & Growth"', 's'], [',', '']],
   [['  stack: [', ''], ['"Next.js"', 's'], [', ', ''], ['"TS"', 's'], ['],', '']],
   [['  tracking: ', ''], ['"Pixel + CAPI"', 's'], [',', '']],
   [['  data: ', ''], ['"Data Science"', 's'], [',', '']],
