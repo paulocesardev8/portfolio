@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: PageProps<'/[locale]/projects
     title,
     description,
     alternates: alternatesFor(`/projects/${slug}`, locale),
-    openGraph: { type: 'article', title, description, url: `/${locale}/projects/${slug}`, images: [p.shots[0] ? { url: p.shots[0].src, width: p.shots[0].width, height: p.shots[0].height, alt: p.shots[0].alt[locale] } : { url: `/images/og/${locale}.png`, width: 1200, height: 630 }] },
+    openGraph: { type: 'article', title, description, url: `/${locale}/projects/${slug}`, images: [p.shots[0] ? { url: p.shots[0].src, width: p.shots[0].width, height: p.shots[0].height, alt: p.shots[0].alt[locale] } : { url: `/images/og/${locale}.png?v=2`, width: 1200, height: 630 }] },
     twitter: { card: 'summary_large_image', title, description },
   };
 }

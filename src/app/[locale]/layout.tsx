@@ -25,8 +25,8 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
     description: meta.description,
     alternates: alternatesFor('', locale),
     authors: [{ name: 'Paulo Cesar', url: 'https://github.com/paulocesardev8' }],
-    openGraph: { type: 'website', siteName: 'Paulo Cesar', title: meta.title, description: meta.description, locale: htmlLang[locale].replace('-', '_'), url: `/${locale}`, images: [{ url: `/images/og/${locale}.png`, width: 1200, height: 630, alt: meta.title }] },
-    twitter: { card: 'summary_large_image', title: meta.title, description: meta.description, images: [`/images/og/${locale}.png`] },
+    openGraph: { type: 'website', siteName: 'Paulo Cesar', title: meta.title, description: meta.description, locale: htmlLang[locale].replace('-', '_'), url: `/${locale}`, images: [{ url: `/images/og/${locale}.png?v=2`, width: 1200, height: 630, alt: meta.title }] },
+    twitter: { card: 'summary_large_image', title: meta.title, description: meta.description, images: [`/images/og/${locale}.png?v=2`] },
   };
 }
 
